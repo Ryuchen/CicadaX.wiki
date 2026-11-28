@@ -4520,7 +4520,7 @@
     }
   },
   "dataset": "https://huggingface.co/datasets/ai-safety-institute/AgentHarm",
-  "generated_at": "2026-11-28T15:45:59.805272+00:00",
+  "generated_at": "2026-11-28T15:58:47.841758+00:00",
   "knowledge_topics": {
     "AI for Security": {
       "Artifact assurance": {
@@ -4568,6 +4568,11 @@
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
           "text": "Model-assisted artifact inspection is a model-assisted approach to security and artifact assurance. Model-assisted artifact inspection is a model-assisted approach to security and artifact assurance. Model-assisted artifact inspection is a model-assisted approach to security and artifact assurance. Model-assisted artifact inspection is a"
+        },
+        "x_recent": {
+          "ids": [],
+          "query": "(\"security operations\" OR \"cybersecurity\" OR \"intrusion detection\" OR \"threat detection\" OR \"malware\" OR \"threat intelligence\" OR \"security alert\" OR \"software supply chain\") (\"artifact\" OR \"package\" OR \"supply chain\" OR \"binary analysis\" OR \"malware classification\") (\"machine learning\" OR \"language model\" OR \"neural\" OR \"deep learning\" OR \"LLM\" OR \"artificial intelligence\")",
+          "status": "not_configured"
         }
       },
       "Evaluation design": {
@@ -4616,6 +4621,11 @@
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
           "text": "Precision, F1 and the Matthews correlation are reported at prevalences of 50%, 10% and 1%, because precision depends on the base rate [ 2 ] ."
+        },
+        "x_recent": {
+          "ids": [],
+          "query": "(\"security operations\" OR \"cybersecurity\" OR \"intrusion detection\" OR \"threat detection\" OR \"malware\" OR \"threat intelligence\" OR \"security alert\" OR \"software supply chain\") (\"false positive\" OR \"alert fatigue\" OR \"precision\" OR \"base rate\" OR \"class imbalance\") (\"machine learning\" OR \"language model\" OR \"neural\" OR \"deep learning\" OR \"LLM\" OR \"artificial intelligence\")",
+          "status": "not_configured"
         }
       },
       "Incident analysis": {
@@ -4667,6 +4677,11 @@
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
           "text": "AI for Security / Incident analysis. How does AI help analysts correlate alerts and triage incidents?"
+        },
+        "x_recent": {
+          "ids": [],
+          "query": "(\"security operations\" OR \"cybersecurity\" OR \"intrusion detection\" OR \"threat detection\" OR \"malware\" OR \"threat intelligence\" OR \"security alert\" OR \"software supply chain\") (\"alert correlation\" OR \"incident response\" OR \"alert triage\" OR \"incident analysis\") (\"machine learning\" OR \"language model\" OR \"neural\" OR \"deep learning\" OR \"LLM\" OR \"artificial intelligence\")",
+          "status": "not_configured"
         }
       },
       "Retrieval and grounding": {
@@ -4715,6 +4730,11 @@
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
           "text": "Retrieval and grounding. Which retrieved records support an analyst's decision?"
+        },
+        "x_recent": {
+          "ids": [],
+          "query": "(\"security operations\" OR \"cybersecurity\" OR \"intrusion detection\" OR \"threat detection\" OR \"malware\" OR \"threat intelligence\" OR \"security alert\" OR \"software supply chain\") (\"retrieval\" OR \"retrieval-augmented\" OR \"grounding\" OR \"reranking\") (\"machine learning\" OR \"language model\" OR \"neural\" OR \"deep learning\" OR \"LLM\" OR \"artificial intelligence\")",
+          "status": "not_configured"
         }
       },
       "Trace evidence": {
@@ -4761,6 +4781,11 @@
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
           "text": "Model-assisted detection"
+        },
+        "x_recent": {
+          "ids": [],
+          "query": "(\"security operations\" OR \"cybersecurity\" OR \"intrusion detection\" OR \"threat detection\" OR \"malware\" OR \"threat intelligence\" OR \"security alert\" OR \"software supply chain\") (\"telemetry\" OR \"endpoint\" OR \"event log\" OR \"provenance\") (\"machine learning\" OR \"language model\" OR \"neural\" OR \"deep learning\" OR \"LLM\" OR \"artificial intelligence\")",
+          "status": "not_configured"
         }
       }
     },
@@ -4802,6 +4827,11 @@
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
           "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+        },
+        "x_recent": {
+          "ids": [],
+          "query": "(\"language model\" OR \"LLM\" OR \"agentic\" OR \"AI agent\" OR \"tool-use\" OR \"tool use\") (\"access control\" OR \"authorization\" OR \"least privilege\" OR \"permissions\")",
+          "status": "not_configured"
         }
       },
       "Agent state": {
@@ -4859,6 +4889,11 @@
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
           "text": "The TACT-Bench is a stateful benchmark built around scenario-specific stories, personas, manipulation tactics, and response-adaptive escalation."
+        },
+        "x_recent": {
+          "ids": [],
+          "query": "(\"language model\" OR \"LLM\" OR \"agentic\" OR \"AI agent\" OR \"tool-use\" OR \"tool use\") (\"stateful\" OR \"checkpoint\" OR \"agent memory\" OR \"task state\")",
+          "status": "not_configured"
         }
       },
       "Canary signals": {
@@ -4906,6 +4941,11 @@
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
           "text": "Canary / AI Signals: How are synthetic markers calibrated and attributed?"
+        },
+        "x_recent": {
+          "ids": [],
+          "query": "(\"language model\" OR \"LLM\" OR \"agentic\" OR \"AI agent\" OR \"tool-use\" OR \"tool use\") (\"canary\" OR \"canaries\" OR \"honeytoken\" OR \"synthetic marker\")",
+          "status": "not_configured"
         }
       },
       "Evaluation design": {
@@ -4954,6 +4994,11 @@
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
           "text": "2611.34819v1: Existing mental-health and psychosocial safety benchmarks assess aspects such as crisis detection, ethics knowledge, role-dependent harm, or therapeutic-response quality ( Byun et al., 2026 ; Shen et al., 2026 ; Lee et al., 2026 ; 2611.33879v1: reaches any"
+        },
+        "x_recent": {
+          "ids": [],
+          "query": "(\"language model\" OR \"LLM\" OR \"agentic\" OR \"AI agent\" OR \"tool-use\" OR \"tool use\") (\"safety evaluation\" OR \"over-refusal\" OR \"benign\" OR \"safety benchmark\")",
+          "status": "not_configured"
         }
       },
       "Retrieval and grounding": {
@@ -5000,6 +5045,11 @@
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
           "text": "Security for AI / Retrieval and Grounding. How do retrieval systems protect source access and grounding?"
+        },
+        "x_recent": {
+          "ids": [],
+          "query": "(\"language model\" OR \"LLM\" OR \"agentic\" OR \"AI agent\" OR \"tool-use\" OR \"tool use\") (\"retrieval-augmented\" OR \"retrieval augmented\" OR \"retrieval authorization\" OR \"grounding\")",
+          "status": "not_configured"
         }
       },
       "Trace evidence": {
@@ -5038,6 +5088,11 @@
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
           "text": "We propose a method that decomposes a rejected trace into reasoning steps and rank them by position-weighted uncertainty."
+        },
+        "x_recent": {
+          "ids": [],
+          "query": "(\"language model\" OR \"LLM\" OR \"agentic\" OR \"AI agent\" OR \"tool-use\" OR \"tool use\") (\"audit log\" OR \"trace\" OR \"provenance\" OR \"telemetry\")",
+          "status": "not_configured"
         }
       }
     }
