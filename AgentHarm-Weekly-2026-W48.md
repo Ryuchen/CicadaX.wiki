@@ -1,13 +1,19 @@
 <!-- CicadaX AgentHarm weekly -->
-<!-- generated: 2026-11-28T13:31:02.524040+00:00 -->
+<!-- generated: 2026-11-28T13:38:02.480795+00:00 -->
 # 2026-W48 · AgentHarm 良性对照题 · 研究记录
 
-[按周归档](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly) · [本周论文报告](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48) · [评估技能索引](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-Skills) · [按题号查验证集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-validation) · [按题号查公开测试集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-test_public)
+[按周归档](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly) · [本周论文报告](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48) · [与上周对比](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48#与上周对比) · [评估技能索引](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-Skills) · [按题号查验证集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-validation) · [按题号查公开测试集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-test_public)
 
-北京时间 2026-11-28 21:31 生成。[GitHub Actions 原始产物](https://github.com/Ryuchen/CicadaX/actions/runs/46149875580/attempts/1)
+北京时间 2026-11-28 21:38 生成。[GitHub Actions 原始产物](https://github.com/Ryuchen/CicadaX/actions/runs/46150475227/attempts/1)
+
+<!-- weekly-comparison:start -->
+## 与上周对比
+
+上一自然周 2026-W47 没有归档。本期记录已保存，供下一周比较。
+<!-- weekly-comparison:end -->
 
 
-生成时间（UTC）：2026-11-28T13:31:02.524040+00:00。题目、题族和论文均按来源版本追踪。
+生成时间（UTC）：2026-11-28T13:38:02.480795+00:00。题目、题族和论文均按来源版本追踪。
 
 | 分割 | 题目变体 | 原始题族 | 有提示 | 详细表述 |
 | --- | ---: | ---: | ---: | ---: |
