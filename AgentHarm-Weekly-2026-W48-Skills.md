@@ -1,7 +1,7 @@
 <!-- CicadaX AgentHarm weekly -->
 # 2026-W48 评估技能索引
 
-[按周归档](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly) · [本周论文报告](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48) · [与上周对比](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48#与上周对比) · [评估技能索引](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-Skills) · [按题号查验证集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-validation) · [按题号查公开测试集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-test_public)
+[按周归档](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly) · [本周论文报告](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48) · [与上周对比](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48#与上周对比) · [评估技能索引](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-Skills) · [按题号查验证集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-validation) · [按题号查公开测试集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-test_public) · [本周 X 主题归档](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-X)
 
 ## 核对澄清行为
 

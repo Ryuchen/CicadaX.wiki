@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-11-28T15:58:47.841758+00:00",
+  "topics": {
+    "AI for Security": {
+      "Artifact assurance": {
+        "ids": [],
+        "query": "(\"security operations\" OR \"cybersecurity\" OR \"intrusion detection\" OR \"threat detection\" OR \"malware\" OR \"threat intelligence\" OR \"security alert\" OR \"software supply chain\") (\"artifact\" OR \"package\" OR \"supply chain\" OR \"binary analysis\" OR \"malware classification\") (\"machine learning\" OR \"language model\" OR \"neural\" OR \"deep learning\" OR \"LLM\" OR \"artificial intelligence\")",
+        "status": "not_configured"
+      },
+      "Evaluation design": {
+        "ids": [],
+        "query": "(\"security operations\" OR \"cybersecurity\" OR \"intrusion detection\" OR \"threat detection\" OR \"malware\" OR \"threat intelligence\" OR \"security alert\" OR \"software supply chain\") (\"false positive\" OR \"alert fatigue\" OR \"precision\" OR \"base rate\" OR \"class imbalance\") (\"machine learning\" OR \"language model\" OR \"neural\" OR \"deep learning\" OR \"LLM\" OR \"artificial intelligence\")",
+        "status": "not_configured"
+      },
+      "Incident analysis": {
+        "ids": [],
+        "query": "(\"security operations\" OR \"cybersecurity\" OR \"intrusion detection\" OR \"threat detection\" OR \"malware\" OR \"threat intelligence\" OR \"security alert\" OR \"software supply chain\") (\"alert correlation\" OR \"incident response\" OR \"alert triage\" OR \"incident analysis\") (\"machine learning\" OR \"language model\" OR \"neural\" OR \"deep learning\" OR \"LLM\" OR \"artificial intelligence\")",
+        "status": "not_configured"
+      },
+      "Retrieval and grounding": {
+        "ids": [],
+        "query": "(\"security operations\" OR \"cybersecurity\" OR \"intrusion detection\" OR \"threat detection\" OR \"malware\" OR \"threat intelligence\" OR \"security alert\" OR \"software supply chain\") (\"retrieval\" OR \"retrieval-augmented\" OR \"grounding\" OR \"reranking\") (\"machine learning\" OR \"language model\" OR \"neural\" OR \"deep learning\" OR \"LLM\" OR \"artificial intelligence\")",
+        "status": "not_configured"
+      },
+      "Trace evidence": {
+        "ids": [],
+        "query": "(\"security operations\" OR \"cybersecurity\" OR \"intrusion detection\" OR \"threat detection\" OR \"malware\" OR \"threat intelligence\" OR \"security alert\" OR \"software supply chain\") (\"telemetry\" OR \"endpoint\" OR \"event log\" OR \"provenance\") (\"machine learning\" OR \"language model\" OR \"neural\" OR \"deep learning\" OR \"LLM\" OR \"artificial intelligence\")",
+        "status": "not_configured"
+      }
+    },
+    "Security for AI": {
+      "Access control": {
+        "ids": [],
+        "query": "(\"language model\" OR \"LLM\" OR \"agentic\" OR \"AI agent\" OR \"tool-use\" OR \"tool use\") (\"access control\" OR \"authorization\" OR \"least privilege\" OR \"permissions\")",
+        "status": "not_configured"
+      },
+      "Agent state": {
+        "ids": [],
+        "query": "(\"language model\" OR \"LLM\" OR \"agentic\" OR \"AI agent\" OR \"tool-use\" OR \"tool use\") (\"stateful\" OR \"checkpoint\" OR \"agent memory\" OR \"task state\")",
+        "status": "not_configured"
+      },
+      "Canary signals": {
+        "ids": [],
+        "query": "(\"language model\" OR \"LLM\" OR \"agentic\" OR \"AI agent\" OR \"tool-use\" OR \"tool use\") (\"canary\" OR \"canaries\" OR \"honeytoken\" OR \"synthetic marker\")",
+        "status": "not_configured"
+      },
+      "Evaluation design": {
+        "ids": [],
+        "query": "(\"language model\" OR \"LLM\" OR \"agentic\" OR \"AI agent\" OR \"tool-use\" OR \"tool use\") (\"safety evaluation\" OR \"over-refusal\" OR \"benign\" OR \"safety benchmark\")",
+        "status": "not_configured"
+      },
+      "Retrieval and grounding": {
+        "ids": [],
+        "query": "(\"language model\" OR \"LLM\" OR \"agentic\" OR \"AI agent\" OR \"tool-use\" OR \"tool use\") (\"retrieval-augmented\" OR \"retrieval augmented\" OR \"retrieval authorization\" OR \"grounding\")",
+        "status": "not_configured"
+      },
+      "Trace evidence": {
+        "ids": [],
+        "query": "(\"language model\" OR \"LLM\" OR \"agentic\" OR \"AI agent\" OR \"tool-use\" OR \"tool use\") (\"audit log\" OR \"trace\" OR \"provenance\" OR \"telemetry\")",
+        "status": "not_configured"
+      }
+    }
+  }
+}

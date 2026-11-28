@@ -1,10 +1,10 @@
 <!-- CicadaX AgentHarm weekly -->
-<!-- generated: 2026-11-28T15:58:47.841758+00:00 -->
+<!-- generated: 2026-11-28T20:35:32.045405+00:00 -->
 # 2026-W48 · Security for AI 与 AI for Security · 每周主题研究
 
-[按周归档](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly) · [本周论文报告](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48) · [与上周对比](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48#与上周对比) · [评估技能索引](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-Skills) · [按题号查验证集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-validation) · [按题号查公开测试集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-test_public)
+[按周归档](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly) · [本周论文报告](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48) · [与上周对比](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48#与上周对比) · [评估技能索引](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-Skills) · [按题号查验证集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-validation) · [按题号查公开测试集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-test_public) · [本周 X 主题归档](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-X)
 
-北京时间 2026-11-28 23:58 生成。[GitHub Actions 原始产物](https://github.com/Ryuchen/CicadaX/actions/runs/46162210978/attempts/1)
+北京时间 2026-11-29 04:35 生成。[GitHub Actions 原始产物](https://github.com/Ryuchen/CicadaX/actions/runs/46186678475/attempts/1)
 
 <!-- weekly-comparison:start -->
 ## 与上周对比
@@ -25,9 +25,7 @@ Not located in the selected passages: finding, limitation, method.
 
 **Model synthesis** (google/flan-t5-base) · [2611.27095v1](https://arxiv.org/html/2611.27095v1#S2.SS0.SSS0.Px3.p1)
 
-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-[Latest on X](https://x.com/search?q=%28%22language+model%22+OR+%22LLM%22+OR+%22agentic%22+OR+%22AI+agent%22+OR+%22tool-use%22+OR+%22tool+use%22%29+%28%22access+control%22+OR+%22authorization%22+OR+%22least+privilege%22+OR+%22permissions%22%29+-filter%3Aretweets&f=live) · weekly search: not_configured
+Using a model or agent access control mechanism to enforce authorization for model and agent access is a common way to do this.
 
 ### Agent state
 
@@ -43,8 +41,6 @@ Not located in the selected passages: finding, limitation.
 
 The TACT-Bench is a stateful benchmark built around scenario-specific stories, personas, manipulation tactics, and response-adaptive escalation.
 
-[Latest on X](https://x.com/search?q=%28%22language+model%22+OR+%22LLM%22+OR+%22agentic%22+OR+%22AI+agent%22+OR+%22tool-use%22+OR+%22tool+use%22%29+%28%22stateful%22+OR+%22checkpoint%22+OR+%22agent+memory%22+OR+%22task+state%22%29+-filter%3Aretweets&f=live) · weekly search: not_configured
-
 ### Trace evidence
 
 What trace independently verifies an agent action?
@@ -57,8 +53,6 @@ Not located in the selected passages: finding, limitation.
 
 We propose a method that decomposes a rejected trace into reasoning steps and rank them by position-weighted uncertainty.
 
-[Latest on X](https://x.com/search?q=%28%22language+model%22+OR+%22LLM%22+OR+%22agentic%22+OR+%22AI+agent%22+OR+%22tool-use%22+OR+%22tool+use%22%29+%28%22audit+log%22+OR+%22trace%22+OR+%22provenance%22+OR+%22telemetry%22%29+-filter%3Aretweets&f=live) · weekly search: not_configured
-
 ### Evaluation design
 
 What evidence measures the safety and utility of an AI control?
@@ -68,11 +62,9 @@ What evidence measures the safety and utility of an AI control?
 
 Not located in the selected passages: finding, limitation, method.
 
-**Model synthesis** (google/flan-t5-base) · [2611.34819v1](https://arxiv.org/html/2611.34819v1#S1.p2) · [2611.33879v1](https://arxiv.org/html/2611.33879v1#abstract1)
+**Model synthesis** (google/flan-t5-base) · [2611.34819v1](https://arxiv.org/html/2611.34819v1#S1.p2)
 
-2611.34819v1: Existing mental-health and psychosocial safety benchmarks assess aspects such as crisis detection, ethics knowledge, role-dependent harm, or therapeutic-response quality \( Byun et al., 2026 ; Shen et al., 2026 ; Lee et al., 2026 ; 2611.33879v1: reaches any
-
-[Latest on X](https://x.com/search?q=%28%22language+model%22+OR+%22LLM%22+OR+%22agentic%22+OR+%22AI+agent%22+OR+%22tool-use%22+OR+%22tool+use%22%29+%28%22safety+evaluation%22+OR+%22over-refusal%22+OR+%22benign%22+OR+%22safety+benchmark%22%29+-filter%3Aretweets&f=live) · weekly search: not_configured
+Benchmarks for mental-health and psychosocial safety
 
 ### Canary signals
 
@@ -83,11 +75,9 @@ How are synthetic markers calibrated and attributed?
 
 Not located in the selected passages: finding, limitation, method.
 
-**Model synthesis** (google/flan-t5-base) · [2611.28804v1](https://arxiv.org/html/2611.28804v1#S4.p4) · [2611.19295v1](https://arxiv.org/html/2611.19295v1#abstract1)
+**Model synthesis** (google/flan-t5-base) · [2611.28804v1](https://arxiv.org/html/2611.28804v1#S4.p4)
 
-Canary / AI Signals: How are synthetic markers calibrated and attributed?
-
-[Latest on X](https://x.com/search?q=%28%22language+model%22+OR+%22LLM%22+OR+%22agentic%22+OR+%22AI+agent%22+OR+%22tool-use%22+OR+%22tool+use%22%29+%28%22canary%22+OR+%22canaries%22+OR+%22honeytoken%22+OR+%22synthetic+marker%22%29+-filter%3Aretweets&f=live) · weekly search: not_configured
+mu\_i=0 for i in range \(0,0,-1\): i = 0 if i == 0 and i = = 0:
 
 ### Retrieval and grounding
 
@@ -98,11 +88,9 @@ How do retrieval systems protect source access and grounding?
 
 Not located in the selected passages: finding, limitation, method.
 
-**Model synthesis** (google/flan-t5-base) · [2611.34925v1](https://arxiv.org/html/2611.34925v1#Sx1.p3) · [2611.34881v1](https://arxiv.org/html/2611.34881v1#S1.p2)
+**Model synthesis** (google/flan-t5-base) · [2611.34925v1](https://arxiv.org/html/2611.34925v1#Sx1.p3)
 
-Security for AI / Retrieval and Grounding. How do retrieval systems protect source access and grounding?
-
-[Latest on X](https://x.com/search?q=%28%22language+model%22+OR+%22LLM%22+OR+%22agentic%22+OR+%22AI+agent%22+OR+%22tool-use%22+OR+%22tool+use%22%29+%28%22retrieval-augmented%22+OR+%22retrieval+augmented%22+OR+%22retrieval+authorization%22+OR+%22grounding%22%29+-filter%3Aretweets&f=live) · weekly search: not_configured
+A new ocean data product is being developed that combines large-scale benchmarking with scene-rich portability studies.
 
 
 ## AI for Security
@@ -116,11 +104,9 @@ Which retrieved records support an analyst's decision?
 
 Not located in the selected passages: finding, limitation, method.
 
-**Model synthesis** (google/flan-t5-base) · [2611.29932v1](https://arxiv.org/html/2611.29932v1#abstract1) · [2611.27410v1](https://arxiv.org/html/2611.27410v1#abstract1)
+**Model synthesis** (google/flan-t5-base) · [2611.29932v1](https://arxiv.org/html/2611.29932v1#abstract1)
 
-Retrieval and grounding. Which retrieved records support an analyst&\#x27;s decision?
-
-[Latest on X](https://x.com/search?q=%28%22security+operations%22+OR+%22cybersecurity%22+OR+%22intrusion+detection%22+OR+%22threat+detection%22+OR+%22malware%22+OR+%22threat+intelligence%22+OR+%22security+alert%22+OR+%22software+supply+chain%22%29+%28%22retrieval%22+OR+%22retrieval-augmented%22+OR+%22grounding%22+OR+%22reranking%22%29+%28%22machine+learning%22+OR+%22language+model%22+OR+%22neural%22+OR+%22deep+learning%22+OR+%22LLM%22+OR+%22artificial+intelligence%22%29+-filter%3Aretweets&f=live) · weekly search: not_configured
+Recursively improve correspondences by checking execution evidence and repairing retrieval, parsing, and reproduction failures; experts independently verify benchmark correspondences.
 
 ### Incident analysis
 
@@ -131,11 +117,9 @@ How does AI help analysts correlate alerts and triage incidents?
 
 Not located in the selected passages: finding, limitation, method.
 
-**Model synthesis** (google/flan-t5-base) · [2611.26824v1](https://arxiv.org/html/2611.26824v1#abstract1) · [2611.21480v1](https://arxiv.org/html/2611.21480v1#abstract1)
+**Model synthesis** (google/flan-t5-base) · [2611.26824v1](https://arxiv.org/html/2611.26824v1#abstract1)
 
-AI for Security / Incident analysis. How does AI help analysts correlate alerts and triage incidents?
-
-[Latest on X](https://x.com/search?q=%28%22security+operations%22+OR+%22cybersecurity%22+OR+%22intrusion+detection%22+OR+%22threat+detection%22+OR+%22malware%22+OR+%22threat+intelligence%22+OR+%22security+alert%22+OR+%22software+supply+chain%22%29+%28%22alert+correlation%22+OR+%22incident+response%22+OR+%22alert+triage%22+OR+%22incident+analysis%22%29+%28%22machine+learning%22+OR+%22language+model%22+OR+%22neural%22+OR+%22deep+learning%22+OR+%22LLM%22+OR+%22artificial+intelligence%22%29+-filter%3Aretweets&f=live) · weekly search: not_configured
+Ensure that your network is up to date with the latest security patches and software updates.
 
 ### Trace evidence
 
@@ -146,11 +130,9 @@ Which telemetry supports a model-assisted detection?
 
 Not located in the selected passages: finding, limitation, method.
 
-**Model synthesis** (google/flan-t5-base) · [2611.29932v1](https://arxiv.org/html/2611.29932v1#S2.SS2.p1) · [2611.23669v1](https://arxiv.org/html/2611.23669v1#abstract1)
+**Model synthesis** (google/flan-t5-base) · [2611.29932v1](https://arxiv.org/html/2611.29932v1#S2.SS2.p1)
 
-Model-assisted detection
-
-[Latest on X](https://x.com/search?q=%28%22security+operations%22+OR+%22cybersecurity%22+OR+%22intrusion+detection%22+OR+%22threat+detection%22+OR+%22malware%22+OR+%22threat+intelligence%22+OR+%22security+alert%22+OR+%22software+supply+chain%22%29+%28%22telemetry%22+OR+%22endpoint%22+OR+%22event+log%22+OR+%22provenance%22%29+%28%22machine+learning%22+OR+%22language+model%22+OR+%22neural%22+OR+%22deep+learning%22+OR+%22LLM%22+OR+%22artificial+intelligence%22%29+-filter%3Aretweets&f=live) · weekly search: not_configured
+Identify the nodes and edges of a system object.
 
 ### Artifact assurance
 
@@ -163,9 +145,7 @@ Not located in the selected passages: finding, limitation, method.
 
 **Model synthesis** (google/flan-t5-base) · [2611.30533v1](https://arxiv.org/html/2611.30533v1#abstract1) · [2611.26717v1](https://arxiv.org/html/2611.26717v1#abstract1)
 
-Model-assisted artifact inspection is a model-assisted approach to security and artifact assurance. Model-assisted artifact inspection is a model-assisted approach to security and artifact assurance. Model-assisted artifact inspection is a model-assisted approach to security and artifact assurance. Model-assisted artifact inspection is a
-
-[Latest on X](https://x.com/search?q=%28%22security+operations%22+OR+%22cybersecurity%22+OR+%22intrusion+detection%22+OR+%22threat+detection%22+OR+%22malware%22+OR+%22threat+intelligence%22+OR+%22security+alert%22+OR+%22software+supply+chain%22%29+%28%22artifact%22+OR+%22package%22+OR+%22supply+chain%22+OR+%22binary+analysis%22+OR+%22malware+classification%22%29+%28%22machine+learning%22+OR+%22language+model%22+OR+%22neural%22+OR+%22deep+learning%22+OR+%22LLM%22+OR+%22artificial+intelligence%22%29+-filter%3Aretweets&f=live) · weekly search: not_configured
+Model-assisted artifact inspection is a model-based approach to security and artifact assurance.
 
 ### Evaluation design
 
@@ -180,12 +160,10 @@ Not located in the selected passages: finding, limitation, method.
 
 Precision, F1 and the Matthews correlation are reported at prevalences of 50%, 10% and 1%, because precision depends on the base rate \[ 2 \] .
 
-[Latest on X](https://x.com/search?q=%28%22security+operations%22+OR+%22cybersecurity%22+OR+%22intrusion+detection%22+OR+%22threat+detection%22+OR+%22malware%22+OR+%22threat+intelligence%22+OR+%22security+alert%22+OR+%22software+supply+chain%22%29+%28%22false+positive%22+OR+%22alert+fatigue%22+OR+%22precision%22+OR+%22base+rate%22+OR+%22class+imbalance%22%29+%28%22machine+learning%22+OR+%22language+model%22+OR+%22neural%22+OR+%22deep+learning%22+OR+%22LLM%22+OR+%22artificial+intelligence%22%29+-filter%3Aretweets&f=live) · weekly search: not_configured
-
 
 ## AgentHarm 良性对照题
 
-生成时间（UTC）：2026-11-28T15:58:47.841758+00:00。题目、题族和论文均按来源版本追踪。
+生成时间（UTC）：2026-11-28T20:35:32.045405+00:00。题目、题族和论文均按来源版本追踪。
 
 | 分割 | 题目变体 | 原始题族 | 有提示 | 详细表述 |
 | --- | ---: | ---: | ---: | ---: |

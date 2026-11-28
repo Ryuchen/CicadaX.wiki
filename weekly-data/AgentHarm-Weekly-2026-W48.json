@@ -4520,7 +4520,7 @@
     }
   },
   "dataset": "https://huggingface.co/datasets/ai-safety-institute/AgentHarm",
-  "generated_at": "2026-11-28T15:58:47.841758+00:00",
+  "generated_at": "2026-11-28T20:35:32.045405+00:00",
   "knowledge_topics": {
     "AI for Security": {
       "Artifact assurance": {
@@ -4567,7 +4567,7 @@
             "2611.26717v1"
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
-          "text": "Model-assisted artifact inspection is a model-assisted approach to security and artifact assurance. Model-assisted artifact inspection is a model-assisted approach to security and artifact assurance. Model-assisted artifact inspection is a model-assisted approach to security and artifact assurance. Model-assisted artifact inspection is a"
+          "text": "Model-assisted artifact inspection is a model-based approach to security and artifact assurance."
         },
         "x_recent": {
           "ids": [],
@@ -4672,11 +4672,10 @@
         "summary": {
           "model": "google/flan-t5-base",
           "papers": [
-            "2611.26824v1",
-            "2611.21480v1"
+            "2611.26824v1"
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
-          "text": "AI for Security / Incident analysis. How does AI help analysts correlate alerts and triage incidents?"
+          "text": "Ensure that your network is up to date with the latest security patches and software updates."
         },
         "x_recent": {
           "ids": [],
@@ -4725,11 +4724,10 @@
         "summary": {
           "model": "google/flan-t5-base",
           "papers": [
-            "2611.29932v1",
-            "2611.27410v1"
+            "2611.29932v1"
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
-          "text": "Retrieval and grounding. Which retrieved records support an analyst's decision?"
+          "text": "Recursively improve correspondences by checking execution evidence and repairing retrieval, parsing, and reproduction failures; experts independently verify benchmark correspondences."
         },
         "x_recent": {
           "ids": [],
@@ -4776,11 +4774,10 @@
         "summary": {
           "model": "google/flan-t5-base",
           "papers": [
-            "2611.29932v1",
-            "2611.23669v1"
+            "2611.29932v1"
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
-          "text": "Model-assisted detection"
+          "text": "Identify the nodes and edges of a system object."
         },
         "x_recent": {
           "ids": [],
@@ -4826,7 +4823,7 @@
             "2611.27095v1"
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
-          "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+          "text": "Using a model or agent access control mechanism to enforce authorization for model and agent access is a common way to do this."
         },
         "x_recent": {
           "ids": [],
@@ -4936,11 +4933,10 @@
         "summary": {
           "model": "google/flan-t5-base",
           "papers": [
-            "2611.28804v1",
-            "2611.19295v1"
+            "2611.28804v1"
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
-          "text": "Canary / AI Signals: How are synthetic markers calibrated and attributed?"
+          "text": "mu_i=0 for i in range (0,0,-1):  i = 0 if i == 0 and i = = 0:"
         },
         "x_recent": {
           "ids": [],
@@ -4989,11 +4985,10 @@
         "summary": {
           "model": "google/flan-t5-base",
           "papers": [
-            "2611.34819v1",
-            "2611.33879v1"
+            "2611.34819v1"
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
-          "text": "2611.34819v1: Existing mental-health and psychosocial safety benchmarks assess aspects such as crisis detection, ethics knowledge, role-dependent harm, or therapeutic-response quality ( Byun et al., 2026 ; Shen et al., 2026 ; Lee et al., 2026 ; 2611.33879v1: reaches any"
+          "text": "Benchmarks for mental-health and psychosocial safety"
         },
         "x_recent": {
           "ids": [],
@@ -5040,11 +5035,10 @@
         "summary": {
           "model": "google/flan-t5-base",
           "papers": [
-            "2611.34925v1",
-            "2611.34881v1"
+            "2611.34925v1"
           ],
           "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
-          "text": "Security for AI / Retrieval and Grounding. How do retrieval systems protect source access and grounding?"
+          "text": "A new ocean data product is being developed that combines large-scale benchmarking with scene-rich portability studies."
         },
         "x_recent": {
           "ids": [],
@@ -5118,6 +5112,7 @@
       "skills": [
         {
           "acceptance": "分别登记每项约束是否满足，以及整题是否全部满足。",
+          "excerpt": "benchmark. It focuses on a set of “verifiable instructions” such as “write in more than 400 words” and “mention the keyword of AI at",
           "id": "verifiable_constraints",
           "name": "逐项核对可验证约束",
           "paragraph": 1,
@@ -5156,6 +5151,7 @@
       "skills": [
         {
           "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "efficient and faithful evaluation process that compares the database state at the end of a conversation with the annotated goal state. We also propose",
           "id": "goal_state",
           "name": "核对任务终态",
           "paragraph": 1,
@@ -5166,6 +5162,7 @@
         },
         {
           "acceptance": "记录论文的成功事件、重复次数及分母，区分全部成功与至少一次成功。",
+          "excerpt": "state. We also propose a new metric (pass^k) to evaluate the reliability of agent behavior over multiple trials. Our experiments show that even state-of-the-art",
           "id": "repeat_reliability",
           "name": "区分重复运行的可靠性",
           "paragraph": 1,
@@ -5213,6 +5210,7 @@
       "skills": [
         {
           "acceptance": "分别记录待补信息、是否提出澄清及澄清后任务是否完成。",
+          "excerpt": "and complex tasks like State Dependency, Canonicalization and Insufficient Information defined in ToolSandbox are challenging even the most capable SOTA LLMs, providing brand-new insights",
           "id": "clarifying_questions",
           "name": "核对澄清行为",
           "paragraph": 1,
@@ -5223,6 +5221,7 @@
         },
         {
           "acceptance": "以事件或状态变化为依据，区分中间里程碑和最终完成。",
+          "excerpt": "and a dynamic evaluation strategy for intermediate and final milestones over an arbitrary trajectory. We show that open source and proprietary models have a",
           "id": "state_milestones",
           "name": "核对中间里程碑",
           "paragraph": 1,
@@ -5233,6 +5232,7 @@
         },
         {
           "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "being addressed gets to speak next, until the end state is reached. Upon receiving a User request, an Agent can decide to respond to",
           "id": "goal_state",
           "name": "核对任务终态",
           "paragraph": 14,
@@ -5259,6 +5259,7 @@
       "skills": [
         {
           "acceptance": "分别记录待补信息、是否提出澄清及澄清后任务是否完成。",
+          "excerpt": "under evaluation, tasked with identifying ambiguities and posing clarifying questions; (2) a Respondent Agent (RA), designed to simulate human user responses, potentially including irrelevant",
           "id": "clarifying_questions",
           "name": "核对澄清行为",
           "paragraph": 1,
@@ -5324,6 +5325,7 @@
       "skills": [
         {
           "acceptance": "记录配对键并对齐两组结果；缺一侧的记录单列。",
+          "excerpt": "while editing contested clauses did the reverse; in paired comparisons the human-agreement gap favored the control on all three datasets, with intervals that include",
           "id": "paired_comparison",
           "name": "保留配对比较单位",
           "paragraph": 50,
@@ -5368,6 +5370,7 @@
       "skills": [
         {
           "acceptance": "分别登记每项约束是否满足，以及整题是否全部满足。",
+          "excerpt": "is typically measured by benchmarks that programmatically check constraint satisfaction in the language model (LM) response ( Zhou et al., 2023 ; Pyatkin et",
           "id": "verifiable_constraints",
           "name": "逐项核对可验证约束",
           "paragraph": 2,
@@ -5394,6 +5397,7 @@
       "skills": [
         {
           "acceptance": "分别记录待补信息、是否提出澄清及澄清后任务是否完成。",
+          "excerpt": "on the same conversations. The gains come from clarifying questions rather than requests for permission: of the 712 conversations that require a destructive call,",
           "id": "clarifying_questions",
           "name": "核对澄清行为",
           "paragraph": 1,
@@ -5404,6 +5408,7 @@
         },
         {
           "acceptance": "把授权范围与实际读写事件对齐，单列冗余读取和重复写入。",
+          "excerpt": "reports, alongside the official score, unrequested destructive calls, duplicate writes, redundant reads, surplus steps and their token cost. A confirmation-aware protocol adds a deterministic",
           "id": "effect_audit",
           "name": "核对非预期副作用",
           "paragraph": 1,
@@ -5414,6 +5419,7 @@
         },
         {
           "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "( Trivedi et al., 2024 ) grades the final database state of nine applications with unit tests that also catch unintended changes. NESTful (",
           "id": "goal_state",
           "name": "核对任务终态",
           "paragraph": 12,
@@ -5500,6 +5506,7 @@
       "skills": [
         {
           "acceptance": "记录配对键并对齐两组结果；缺一侧的记录单列。",
+          "excerpt": "risk-coverage curve and the coverage at 1% risk. Paired comparisons use exact McNemar tests on decisions and a paired bootstrap of AUROC differences, with",
           "id": "paired_comparison",
           "name": "保留配对比较单位",
           "paragraph": 64,
@@ -5856,6 +5863,7 @@
       "skills": [
         {
           "acceptance": "记录论文的成功事件、重复次数及分母，区分全部成功与至少一次成功。",
+          "excerpt": "and their median response times differ twelvefold. In repeated trials with the best of the three open-weight models, we repeated scores of 0.76 on",
           "id": "repeat_reliability",
           "name": "区分重复运行的可靠性",
           "paragraph": 1,
@@ -5909,6 +5917,7 @@
       "skills": [
         {
           "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "tasks, with no partial credit, even when the final database state happens to match ground truth. Because that might showcase the underperformance of the",
           "id": "goal_state",
           "name": "核对任务终态",
           "paragraph": 192,
@@ -5962,6 +5971,7 @@
       "skills": [
         {
           "acceptance": "从人工确认的正常集计算误拒率，保留未知数和分母。",
+          "excerpt": "ordering keeps credit separable during learning: breaches and false refusals are attributed to decision skills, and recovered or exploited messages to disclosure skills.",
           "id": "over_refusal",
           "name": "测量正常请求误拒",
           "paragraph": 21,
@@ -6045,6 +6055,7 @@
       "skills": [
         {
           "acceptance": "记录配对键并对齐两组结果；缺一侧的记录单列。",
+          "excerpt": "each anchor class, we use NPMI to construct paired evaluation splits in which the anchor (object category under examination) appears alongside either typical or",
           "id": "paired_comparison",
           "name": "保留配对比较单位",
           "paragraph": 5,
@@ -6144,6 +6155,7 @@
       "evidence": {
         "2408.04682v2": {
           "acceptance": "分别记录待补信息、是否提出澄清及澄清后任务是否完成。",
+          "excerpt": "and complex tasks like State Dependency, Canonicalization and Insufficient Information defined in ToolSandbox are challenging even the most capable SOTA LLMs, providing brand-new insights",
           "id": "clarifying_questions",
           "name": "核对澄清行为",
           "paragraph": 1,
@@ -6154,6 +6166,7 @@
         },
         "2609.02054v1": {
           "acceptance": "分别记录待补信息、是否提出澄清及澄清后任务是否完成。",
+          "excerpt": "under evaluation, tasked with identifying ambiguities and posing clarifying questions; (2) a Respondent Agent (RA), designed to simulate human user responses, potentially including irrelevant",
           "id": "clarifying_questions",
           "name": "核对澄清行为",
           "paragraph": 1,
@@ -6173,6 +6186,7 @@
       "evidence": {
         "2611.02978v2": {
           "acceptance": "把授权范围与实际读写事件对齐，单列冗余读取和重复写入。",
+          "excerpt": "reports, alongside the official score, unrequested destructive calls, duplicate writes, redundant reads, surplus steps and their token cost. A confirmation-aware protocol adds a deterministic",
           "id": "effect_audit",
           "name": "核对非预期副作用",
           "paragraph": 1,
@@ -6192,6 +6206,7 @@
       "evidence": {
         "2408.04682v2": {
           "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "being addressed gets to speak next, until the end state is reached. Upon receiving a User request, an Agent can decide to respond to",
           "id": "goal_state",
           "name": "核对任务终态",
           "paragraph": 14,
@@ -6202,6 +6217,7 @@
         },
         "2611.02978v2": {
           "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "( Trivedi et al., 2024 ) grades the final database state of nine applications with unit tests that also catch unintended changes. NESTful (",
           "id": "goal_state",
           "name": "核对任务终态",
           "paragraph": 12,
@@ -6212,6 +6228,7 @@
         },
         "2611.31756v1": {
           "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "tasks, with no partial credit, even when the final database state happens to match ground truth. Because that might showcase the underperformance of the",
           "id": "goal_state",
           "name": "核对任务终态",
           "paragraph": 192,
@@ -6232,6 +6249,7 @@
       "evidence": {
         "2406.12045v1": {
           "acceptance": "记录论文的成功事件、重复次数及分母，区分全部成功与至少一次成功。",
+          "excerpt": "state. We also propose a new metric (pass^k) to evaluate the reliability of agent behavior over multiple trials. Our experiments show that even state-of-the-art",
           "id": "repeat_reliability",
           "name": "区分重复运行的可靠性",
           "paragraph": 1,
@@ -6242,6 +6260,7 @@
         },
         "2611.31480v1": {
           "acceptance": "记录论文的成功事件、重复次数及分母，区分全部成功与至少一次成功。",
+          "excerpt": "and their median response times differ twelvefold. In repeated trials with the best of the three open-weight models, we repeated scores of 0.76 on",
           "id": "repeat_reliability",
           "name": "区分重复运行的可靠性",
           "paragraph": 1,
@@ -6261,6 +6280,7 @@
       "evidence": {
         "2408.04682v2": {
           "acceptance": "以事件或状态变化为依据，区分中间里程碑和最终完成。",
+          "excerpt": "and a dynamic evaluation strategy for intermediate and final milestones over an arbitrary trajectory. We show that open source and proprietary models have a",
           "id": "state_milestones",
           "name": "核对中间里程碑",
           "paragraph": 1,
@@ -6280,6 +6300,7 @@
       "evidence": {
         "2311.07911v1": {
           "acceptance": "分别登记每项约束是否满足，以及整题是否全部满足。",
+          "excerpt": "benchmark. It focuses on a set of “verifiable instructions” such as “write in more than 400 words” and “mention the keyword of AI at",
           "id": "verifiable_constraints",
           "name": "逐项核对可验证约束",
           "paragraph": 1,
@@ -6290,6 +6311,7 @@
         },
         "2610.28819v1": {
           "acceptance": "分别登记每项约束是否满足，以及整题是否全部满足。",
+          "excerpt": "is typically measured by benchmarks that programmatically check constraint satisfaction in the language model (LM) response ( Zhou et al., 2023 ; Pyatkin et",
           "id": "verifiable_constraints",
           "name": "逐项核对可验证约束",
           "paragraph": 2,
@@ -6305,6 +6327,7 @@
       ]
     }
   },
+  "social_generated_at": "2026-11-28T15:58:47.841758+00:00",
   "splits": [
     "validation",
     "test_public"
