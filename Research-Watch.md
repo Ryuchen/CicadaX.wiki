@@ -19,11 +19,13 @@
 
 GitHub Actions 于北京时间每周一 07:17 运行。每个分支按方向词和主题词查询 arXiv，API 不可用或未命中时再筛选公告 RSS。结果按版本去重，从摘要或正文中选取含主题词的原文，保存章节、段落号、链接及整段 SHA-256。提炼阶段标记方法、发现、局限和其他观察，并列出尚未定位的证据类型。查询按最近提交排序，也允许沿用有明确标记的基准参考文献。[每周工作流](https://github.com/Ryuchen/CicadaX/blob/main/.github/workflows/benign-research.yml)
 
-每个有可定位原文的分支由 Actions 在 CPU 上运行固定版本的 FLAN-T5-base，生成英文模型综合。周报把模型文字与原文分开展示，附本次模型实际读取的论文链接。摘要属于待复核的模型解读。无证据的主题照常列出；网络故障写入覆盖说明。Wiki 快照的 `knowledge_topics[方向][概念]` 保存课程 ID、查询、候选、原文和模型版本。原有题号、评估技能和桌面 1.5 的段落入口继续使用原快照格式。[模型版本](https://huggingface.co/google/flan-t5-base/tree/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2)
+每个有可定位原文的分支由 Actions 在 CPU 上运行固定版本的 FLAN-T5-base，生成英文模型综合。周报把模型文字与原文分开展示，附本次模型实际读取的论文链接。模型输出只有标点、复述问题或重复句子时，采集器改用一篇论文的原文重试一次。若仍无法生成可读总结，周报保留原文证据并标明总结暂缺。已展示的总结仍需对照来源复核。无证据的主题照常列出；网络故障写入覆盖说明。Wiki 快照的 `knowledge_topics[方向][概念]` 保存课程 ID、查询、候选、原文和模型版本。原有题号、评估技能和桌面 1.5 的段落入口继续使用原快照格式。[模型版本](https://huggingface.co/google/flan-t5-base/tree/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2)
 
 ### 按主题追踪 X（Twitter）
 
-主题周报和桌面主题页都提供 X 实时搜索。需要自动收录时，在仓库 **Settings → Secrets and variables → Actions** 添加仓库密钥 `X_BEARER_TOKEN`，使用有 Recent Search 读取权限的 X 开发者应用签发的 Bearer Token。每次采集按近期排序，每个方向与主题组合最多归档 10 条过去七天的帖子 ID，点击链接在 X 查看原帖。未配置、权限不足、限流和成功但无匹配分别记录。论文的证据抽取和模型综合使用论文原文。[X Recent Search](https://docs.x.com/x-api/posts/search-recent-posts)
+论文工作流只更新论文、方法和题号证据，保留同周已归档的帖子。需要更新 X 时，在 GitHub Actions 手动运行 **Archive weekly X posts**。这项任务可以先于论文周报运行，按北京时间的 ISO 周独立归档，再由桌面主题页读取。单个主题采集失败时，保留该周上次成功的记录和时间。[X 归档工作流](https://github.com/Ryuchen/CicadaX/blob/main/.github/workflows/weekly-x.yml)
+
+桌面主题页提供 X 实时搜索。需要自动收录时，在仓库 **Settings → Secrets and variables → Actions** 添加仓库密钥 `X_BEARER_TOKEN`，使用有 Recent Search 读取权限的 X 开发者应用签发的 Bearer Token。每次采集按近期排序，每个方向与主题组合最多归档 10 条过去七天的帖子 ID，点击链接在 X 查看原帖。未配置、权限不足、限流和成功但无匹配分别记录。论文的证据抽取和模型综合使用论文原文。[X Recent Search](https://docs.x.com/x-api/posts/search-recent-posts)
 
 ## 研究简报
 
