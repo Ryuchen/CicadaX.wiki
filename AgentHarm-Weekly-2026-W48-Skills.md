@@ -8,6 +8,7 @@
 分别记录待补信息、是否提出澄清及澄清后任务是否完成。 本周涉及 104 条题目变体。
 
 - [2408.04682v2 · HTML 第 1 段](https://arxiv.org/html/2408.04682v2#abstract1)
+- [2609.02054v1 · HTML 第 1 段](https://arxiv.org/html/2609.02054v1#abstract1)
 
 ## 核对非预期副作用
 
