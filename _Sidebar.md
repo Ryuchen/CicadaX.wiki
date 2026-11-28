@@ -26,5 +26,6 @@
 <!-- research-nav:start -->
 - [Security for AI 研究追踪](https://github.com/Ryuchen/CicadaX/wiki/Research-Watch)
 - [2026 年 11 月 · Security for AI 研究简报](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-11)
+- [AgentHarm 良性对照题研究指南](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-11-AgentHarm)
 - [历史资料与代表作](https://github.com/Ryuchen/CicadaX/wiki/Research-Archive)
 <!-- research-nav:end -->
