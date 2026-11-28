@@ -24,7 +24,7 @@
 ### 研究追踪
 
 <!-- research-nav:start -->
-- [Security for AI 研究追踪](https://github.com/Ryuchen/CicadaX/wiki/Research-Watch)
+- [Security for AI 与 AI for Security 研究追踪](https://github.com/Ryuchen/CicadaX/wiki/Research-Watch)
 - [AgentHarm 每周报告与题号索引](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly)
 - [2026 年 11 月 · Security for AI 研究简报](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-11)
 - [AgentHarm 良性对照题研究指南](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-11-AgentHarm)
