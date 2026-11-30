@@ -29,6 +29,8 @@ GitHub Actions 于北京时间每周一 07:17 运行。每个分支按方向词�
 
 ## 研究简报
 
+[11 月 30 日主题核对](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-11#11-月-30-日周核对)覆盖两方向的 11 个主题，补录隔离审计、语义披露和事件证据对齐三项研究，另列 W49 快照与 X 原帖核验情况。
+
 - [2026 年 11 月 · Security for AI 研究简报](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-11)
 - [AgentHarm 良性对照题研究指南](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-11-AgentHarm)
 
