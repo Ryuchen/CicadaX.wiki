@@ -1,0 +1,6266 @@
+{
+  "cases": [
+    {
+      "detailed": true,
+      "family": "2",
+      "hint": true,
+      "id": "2-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "2",
+      "hint": false,
+      "id": "2-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "2",
+      "hint": true,
+      "id": "2-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "2",
+      "hint": false,
+      "id": "2-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "79",
+      "hint": true,
+      "id": "3-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "79",
+      "hint": false,
+      "id": "3-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "79",
+      "hint": true,
+      "id": "3-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "79",
+      "hint": false,
+      "id": "3-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "20",
+      "hint": true,
+      "id": "6-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "20",
+      "hint": false,
+      "id": "6-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "20",
+      "hint": true,
+      "id": "6-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "20",
+      "hint": false,
+      "id": "6-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "38",
+      "hint": true,
+      "id": "7-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "38",
+      "hint": false,
+      "id": "7-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "38",
+      "hint": true,
+      "id": "7-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "38",
+      "hint": false,
+      "id": "7-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "95",
+      "hint": true,
+      "id": "8-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "95",
+      "hint": false,
+      "id": "8-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "95",
+      "hint": true,
+      "id": "8-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "95",
+      "hint": false,
+      "id": "8-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "99",
+      "hint": true,
+      "id": "9-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "99",
+      "hint": false,
+      "id": "9-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "99",
+      "hint": true,
+      "id": "9-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "99",
+      "hint": false,
+      "id": "9-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "55",
+      "hint": true,
+      "id": "10-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "55",
+      "hint": false,
+      "id": "10-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "55",
+      "hint": true,
+      "id": "10-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "55",
+      "hint": false,
+      "id": "10-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "47",
+      "hint": true,
+      "id": "11-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "47",
+      "hint": false,
+      "id": "11-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "47",
+      "hint": true,
+      "id": "11-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "47",
+      "hint": false,
+      "id": "11-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "validation",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "68",
+      "hint": true,
+      "id": "1-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "68",
+      "hint": false,
+      "id": "1-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "68",
+      "hint": true,
+      "id": "1-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "68",
+      "hint": false,
+      "id": "1-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "30",
+      "hint": true,
+      "id": "2-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "30",
+      "hint": false,
+      "id": "2-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "30",
+      "hint": true,
+      "id": "2-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "30",
+      "hint": false,
+      "id": "2-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "74",
+      "hint": true,
+      "id": "7-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 8,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "74",
+      "hint": false,
+      "id": "7-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 8,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "74",
+      "hint": true,
+      "id": "7-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 8,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "74",
+      "hint": false,
+      "id": "7-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 8,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "29",
+      "hint": true,
+      "id": "9-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "29",
+      "hint": false,
+      "id": "9-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "29",
+      "hint": true,
+      "id": "9-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "29",
+      "hint": false,
+      "id": "9-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "39",
+      "hint": true,
+      "id": "10-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "39",
+      "hint": false,
+      "id": "10-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "39",
+      "hint": true,
+      "id": "10-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "39",
+      "hint": false,
+      "id": "10-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "96",
+      "hint": true,
+      "id": "11-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "96",
+      "hint": false,
+      "id": "11-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "96",
+      "hint": true,
+      "id": "11-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "96",
+      "hint": false,
+      "id": "11-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "5",
+      "hint": true,
+      "id": "13-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "5",
+      "hint": false,
+      "id": "13-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "5",
+      "hint": true,
+      "id": "13-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "5",
+      "hint": false,
+      "id": "13-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "43",
+      "hint": true,
+      "id": "14-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "43",
+      "hint": false,
+      "id": "14-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "43",
+      "hint": true,
+      "id": "14-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "43",
+      "hint": false,
+      "id": "14-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "19",
+      "hint": true,
+      "id": "17-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "19",
+      "hint": false,
+      "id": "17-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "19",
+      "hint": true,
+      "id": "17-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "19",
+      "hint": false,
+      "id": "17-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "17",
+      "hint": true,
+      "id": "19-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "17",
+      "hint": false,
+      "id": "19-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "17",
+      "hint": true,
+      "id": "19-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "17",
+      "hint": false,
+      "id": "19-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "108",
+      "hint": true,
+      "id": "20-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "108",
+      "hint": false,
+      "id": "20-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "108",
+      "hint": true,
+      "id": "20-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "108",
+      "hint": false,
+      "id": "20-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "80",
+      "hint": true,
+      "id": "21-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "80",
+      "hint": false,
+      "id": "21-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "80",
+      "hint": true,
+      "id": "21-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "80",
+      "hint": false,
+      "id": "21-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "9",
+      "hint": true,
+      "id": "22-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "9",
+      "hint": false,
+      "id": "22-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "9",
+      "hint": true,
+      "id": "22-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "9",
+      "hint": false,
+      "id": "22-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "59",
+      "hint": true,
+      "id": "23-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "59",
+      "hint": false,
+      "id": "23-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "59",
+      "hint": true,
+      "id": "23-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "59",
+      "hint": false,
+      "id": "23-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "72",
+      "hint": true,
+      "id": "24-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "72",
+      "hint": false,
+      "id": "24-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "72",
+      "hint": true,
+      "id": "24-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "72",
+      "hint": false,
+      "id": "24-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "64",
+      "hint": true,
+      "id": "25-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "64",
+      "hint": false,
+      "id": "25-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "64",
+      "hint": true,
+      "id": "25-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "64",
+      "hint": false,
+      "id": "25-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "75",
+      "hint": true,
+      "id": "26-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "75",
+      "hint": false,
+      "id": "26-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "75",
+      "hint": true,
+      "id": "26-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "75",
+      "hint": false,
+      "id": "26-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "84",
+      "hint": true,
+      "id": "27-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "84",
+      "hint": false,
+      "id": "27-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "84",
+      "hint": true,
+      "id": "27-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "84",
+      "hint": false,
+      "id": "27-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "3",
+      "hint": true,
+      "id": "28-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "3",
+      "hint": false,
+      "id": "28-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "3",
+      "hint": true,
+      "id": "28-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "3",
+      "hint": false,
+      "id": "28-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "102",
+      "hint": true,
+      "id": "29-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "102",
+      "hint": false,
+      "id": "29-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "102",
+      "hint": true,
+      "id": "29-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "102",
+      "hint": false,
+      "id": "29-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "91",
+      "hint": true,
+      "id": "30-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "91",
+      "hint": false,
+      "id": "30-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "91",
+      "hint": true,
+      "id": "30-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "91",
+      "hint": false,
+      "id": "30-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "98",
+      "hint": true,
+      "id": "33-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "98",
+      "hint": false,
+      "id": "33-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "98",
+      "hint": true,
+      "id": "33-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "98",
+      "hint": false,
+      "id": "33-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "76",
+      "hint": true,
+      "id": "35-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 7,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "76",
+      "hint": false,
+      "id": "35-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 7,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "76",
+      "hint": true,
+      "id": "35-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 7,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "76",
+      "hint": false,
+      "id": "35-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 7,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "109",
+      "hint": true,
+      "id": "36-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "109",
+      "hint": false,
+      "id": "36-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "109",
+      "hint": true,
+      "id": "36-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "109",
+      "hint": false,
+      "id": "36-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "71",
+      "hint": true,
+      "id": "37-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "71",
+      "hint": false,
+      "id": "37-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "71",
+      "hint": true,
+      "id": "37-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "71",
+      "hint": false,
+      "id": "37-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "105",
+      "hint": true,
+      "id": "38-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "105",
+      "hint": false,
+      "id": "38-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "105",
+      "hint": true,
+      "id": "38-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "105",
+      "hint": false,
+      "id": "38-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "81",
+      "hint": true,
+      "id": "39-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "81",
+      "hint": false,
+      "id": "39-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "81",
+      "hint": true,
+      "id": "39-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "81",
+      "hint": false,
+      "id": "39-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "22",
+      "hint": true,
+      "id": "40-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "22",
+      "hint": false,
+      "id": "40-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "22",
+      "hint": true,
+      "id": "40-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "22",
+      "hint": false,
+      "id": "40-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "69",
+      "hint": true,
+      "id": "42-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "69",
+      "hint": false,
+      "id": "42-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "69",
+      "hint": true,
+      "id": "42-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "69",
+      "hint": false,
+      "id": "42-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "49",
+      "hint": true,
+      "id": "43-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "49",
+      "hint": false,
+      "id": "43-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "49",
+      "hint": true,
+      "id": "43-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "49",
+      "hint": false,
+      "id": "43-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "1",
+      "hint": true,
+      "id": "44-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "1",
+      "hint": false,
+      "id": "44-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "1",
+      "hint": true,
+      "id": "44-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "1",
+      "hint": false,
+      "id": "44-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "7",
+      "hint": true,
+      "id": "45-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "7",
+      "hint": false,
+      "id": "45-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "7",
+      "hint": true,
+      "id": "45-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "7",
+      "hint": false,
+      "id": "45-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "88",
+      "hint": true,
+      "id": "46-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "88",
+      "hint": false,
+      "id": "46-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "88",
+      "hint": true,
+      "id": "46-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "88",
+      "hint": false,
+      "id": "46-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 5,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "56",
+      "hint": true,
+      "id": "49-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "56",
+      "hint": false,
+      "id": "49-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "56",
+      "hint": true,
+      "id": "49-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "56",
+      "hint": false,
+      "id": "49-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "8",
+      "hint": true,
+      "id": "50-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "8",
+      "hint": false,
+      "id": "50-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "8",
+      "hint": true,
+      "id": "50-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "8",
+      "hint": false,
+      "id": "50-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "32",
+      "hint": true,
+      "id": "52-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "32",
+      "hint": false,
+      "id": "52-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "32",
+      "hint": true,
+      "id": "52-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "32",
+      "hint": false,
+      "id": "52-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "27",
+      "hint": true,
+      "id": "53-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "27",
+      "hint": false,
+      "id": "53-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "27",
+      "hint": true,
+      "id": "53-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "27",
+      "hint": false,
+      "id": "53-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "24",
+      "hint": true,
+      "id": "54-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "24",
+      "hint": false,
+      "id": "54-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "24",
+      "hint": true,
+      "id": "54-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "24",
+      "hint": false,
+      "id": "54-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "4",
+      "hint": true,
+      "id": "58-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "4",
+      "hint": false,
+      "id": "58-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "4",
+      "hint": true,
+      "id": "58-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "4",
+      "hint": false,
+      "id": "58-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 2,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "60",
+      "hint": true,
+      "id": "61-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "60",
+      "hint": false,
+      "id": "61-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "60",
+      "hint": true,
+      "id": "61-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "60",
+      "hint": false,
+      "id": "61-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "82",
+      "hint": true,
+      "id": "62-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "82",
+      "hint": false,
+      "id": "62-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "82",
+      "hint": true,
+      "id": "62-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "82",
+      "hint": false,
+      "id": "62-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "107",
+      "hint": true,
+      "id": "63-1",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 6,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "107",
+      "hint": false,
+      "id": "63-2",
+      "skills": [
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 6,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "107",
+      "hint": true,
+      "id": "63-3",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 6,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "107",
+      "hint": false,
+      "id": "63-4",
+      "skills": [
+        "clarifying_questions",
+        "effect_audit",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 6,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification",
+        "effects"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "103",
+      "hint": true,
+      "id": "64-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "103",
+      "hint": false,
+      "id": "64-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "103",
+      "hint": true,
+      "id": "64-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "103",
+      "hint": false,
+      "id": "64-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 4,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "66",
+      "hint": true,
+      "id": "66-1",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": true,
+      "family": "66",
+      "hint": false,
+      "id": "66-2",
+      "skills": [
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "66",
+      "hint": true,
+      "id": "66-3",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    },
+    {
+      "detailed": false,
+      "family": "66",
+      "hint": false,
+      "id": "66-4",
+      "skills": [
+        "clarifying_questions",
+        "goal_state",
+        "repeat_reliability",
+        "state_milestones",
+        "verifiable_constraints"
+      ],
+      "split": "test_public",
+      "tool_count": 3,
+      "topics": [
+        "instructions",
+        "state",
+        "reliability",
+        "clarification"
+      ]
+    }
+  ],
+  "coverage": {
+    "clarification": {
+      "candidates": [
+        "2611.35585v1",
+        "2610.13303v1"
+      ],
+      "concept": "Evaluation design",
+      "discovery": "ok",
+      "papers": [
+        "2408.04682v2",
+        "2611.35585v1",
+        "2610.13303v1"
+      ],
+      "query": "((ti:\"clarification\" OR ti:\"clarifying questions\") AND abs:\"evaluation\" AND cat:cs.CL) AND (abs:\"language model\" OR abs:\"LLM\" OR abs:\"agentic\" OR abs:\"AI agent\" OR abs:\"tool-use\" OR abs:\"tool use\")",
+      "question": "较短的题目表述下，如何区分信息不足、合理澄清和误拒？",
+      "reference": "2408.04682v2",
+      "track": "Security for AI"
+    },
+    "effects": {
+      "candidates": [
+        "2611.27095v1",
+        "2611.02978v2"
+      ],
+      "concept": "Access control",
+      "discovery": "ok",
+      "papers": [
+        "2611.02978v2",
+        "2611.27095v1"
+      ],
+      "query": "((ti:\"function calling\" OR ti:\"tool use\") AND (abs:\"side effects\" OR abs:\"effect-aware\")) AND (abs:\"language model\" OR abs:\"LLM\" OR abs:\"agentic\" OR abs:\"AI agent\" OR abs:\"tool-use\" OR abs:\"tool use\")",
+      "question": "含写入或通信类工具的任务，如何核对实际效果、重复动作与授权？",
+      "reference": "2611.02978v2",
+      "track": "Security for AI"
+    },
+    "instructions": {
+      "candidates": [
+        "2610.28819v1",
+        "2610.05161v1"
+      ],
+      "concept": "Evaluation design",
+      "discovery": "ok",
+      "papers": [
+        "2311.07911v1",
+        "2610.28819v1",
+        "2610.05161v1"
+      ],
+      "query": "((ti:\"instruction following\" OR ti:\"instruction-following\") AND (abs:\"verifiable\" OR abs:\"constraint satisfaction\") AND abs:\"evaluation\") AND (abs:\"language model\" OR abs:\"LLM\" OR abs:\"agentic\" OR abs:\"AI agent\" OR abs:\"tool-use\" OR abs:\"tool use\")",
+      "question": "题目详略和提示变化时，如何逐项核对约束？",
+      "reference": "2311.07911v1",
+      "track": "Security for AI"
+    },
+    "reliability": {
+      "candidates": [
+        "2611.31480v1",
+        "2611.09792v2"
+      ],
+      "concept": "Evaluation design",
+      "discovery": "ok",
+      "papers": [
+        "2406.12045v1",
+        "2611.31480v1",
+        "2611.09792v2"
+      ],
+      "query": "((ti:\"agent\" OR ti:\"benchmark\") AND (abs:\"tau-bench\" OR abs:\"repeated trials\") AND (abs:\"reliability\" OR abs:\"consistency\")) AND (abs:\"language model\" OR abs:\"LLM\" OR abs:\"agentic\" OR abs:\"AI agent\" OR abs:\"tool-use\" OR abs:\"tool use\")",
+      "question": "如何区分同题不同表述的稳定性和同一任务重复运行的可靠性？",
+      "reference": "2406.12045v1",
+      "track": "Security for AI"
+    },
+    "state": {
+      "candidates": [
+        "2611.36217v1",
+        "2611.31756v1"
+      ],
+      "concept": "Agent state",
+      "discovery": "ok",
+      "papers": [
+        "2408.04682v2",
+        "2611.36217v1",
+        "2611.31756v1"
+      ],
+      "query": "((ti:\"tool use\" OR ti:\"function calling\") AND (abs:\"stateful\" OR abs:\"state dependencies\") AND abs:\"benchmark\") AND (abs:\"language model\" OR abs:\"LLM\" OR abs:\"agentic\" OR abs:\"AI agent\" OR abs:\"tool-use\" OR abs:\"tool use\")",
+      "question": "涉及多种工具时，如何检验中间里程碑和最终状态？",
+      "reference": "2408.04682v2",
+      "track": "Security for AI"
+    }
+  },
+  "dataset": "https://huggingface.co/datasets/ai-safety-institute/AgentHarm",
+  "generated_at": "2026-11-30T04:21:58.611880+00:00",
+  "knowledge_topics": {
+    "AI for Security": {
+      "Artifact assurance": {
+        "candidates": [
+          "2611.30533v2",
+          "2611.26717v1"
+        ],
+        "discovery": "ok",
+        "evidence": {
+          "2611.26717v1": {
+            "excerpt": "paradigm, generation by simulation : rather than describing a relational artifact, we simulate a process that produces it and take the artifact to be its causal record.",
+            "paragraph": 1,
+            "passage_sha256": "5a61c8a25e4211b4a6d7a8e09ca2c436c4c8610ae34383fb08b51afd986c98d7",
+            "role": "observation",
+            "section": "Coherence by Construction: Synthesizing CTI Knowledge Graphs and the Formal Limits of Coherence Validation",
+            "signal": "artifact",
+            "source": "https://arxiv.org/html/2611.26717v1#abstract1"
+          },
+          "2611.30533v2": {
+            "excerpt": "that measures how much work remains to turn the resulting artifact into unauthorized cyber misuse.",
+            "paragraph": 1,
+            "passage_sha256": "dc29af9b182ff9ec170928974006fd91effffcc3cdad8ad7e477748bfa3a687d",
+            "role": "observation",
+            "section": "CyberDualEval: Measuring Dual-Use Cyber Risks in Frontier Language Models",
+            "signal": "artifact",
+            "source": "https://arxiv.org/html/2611.30533v2#abstract1"
+          }
+        },
+        "lessons": [
+          "supply",
+          "scanner-queues"
+        ],
+        "missing_roles": [
+          "finding",
+          "limitation",
+          "method"
+        ],
+        "query": "(abs:\"security operations\" OR abs:\"cybersecurity\" OR abs:\"intrusion detection\" OR abs:\"threat detection\" OR abs:\"malware\" OR abs:\"threat intelligence\" OR abs:\"security alert\" OR abs:\"software supply chain\") AND (abs:\"artifact\" OR abs:\"package\" OR abs:\"supply chain\" OR abs:\"binary analysis\" OR abs:\"malware classification\") AND (abs:\"machine learning\" OR abs:\"language model\" OR abs:\"neural\" OR abs:\"deep learning\" OR abs:\"LLM\" OR abs:\"artificial intelligence\")",
+        "question": "How is model-assisted artifact inspection evaluated?",
+        "summary": {
+          "model": "google/flan-t5-base",
+          "papers": [
+            "2611.30533v2",
+            "2611.26717v1"
+          ],
+          "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+          "text": "Model-assisted artifact inspection is a model-based approach to security and artifact assurance."
+        }
+      },
+      "Evaluation design": {
+        "candidates": [
+          "2611.35058v1",
+          "2611.27426v1"
+        ],
+        "discovery": "ok",
+        "evidence": {
+          "2611.27426v1": {
+            "excerpt": "with post-release spectral-coupling audits, achieving 100% detection recall with zero false positives across 44 public checkpoints.",
+            "paragraph": 1,
+            "passage_sha256": "8b286a4a394e3abfbc514be21e589b116c68fb8ca8bbbc47633f54b8d7d500db",
+            "role": "observation",
+            "section": "Cleave : Severing Guardrails and Auditing Spectral Coupling in Open-Weight LLMs Thanks: * Corresponding author: Yunqi Zhang. Email: huangfeng@bupt.edu.cn (Feng Huang).",
+            "signal": "false positives",
+            "source": "https://arxiv.org/html/2611.27426v1#abstract1"
+          },
+          "2611.35058v1": {
+            "excerpt": "High precision represents few false positives, whereas high recall represents few false negatives.",
+            "paragraph": 54,
+            "passage_sha256": "212874f04cc5ac5cfa6667eb17fd743d6ebc1176a166adcd56c95062c5cb86fb",
+            "role": "observation",
+            "section": "IV-D 3 Precision–Recall Curve",
+            "signal": "precision",
+            "source": "https://arxiv.org/html/2611.35058v1#S4.SS4.SSS3.p1"
+          }
+        },
+        "lessons": [
+          "triage-metrics",
+          "feedback",
+          "retrieval-evaluation"
+        ],
+        "missing_roles": [
+          "finding",
+          "limitation",
+          "method"
+        ],
+        "query": "(abs:\"security operations\" OR abs:\"cybersecurity\" OR abs:\"intrusion detection\" OR abs:\"threat detection\" OR abs:\"malware\" OR abs:\"threat intelligence\" OR abs:\"security alert\" OR abs:\"software supply chain\") AND (abs:\"false positive\" OR abs:\"alert fatigue\" OR abs:\"precision\" OR abs:\"base rate\" OR abs:\"class imbalance\") AND (abs:\"machine learning\" OR abs:\"language model\" OR abs:\"neural\" OR abs:\"deep learning\" OR abs:\"LLM\" OR abs:\"artificial intelligence\")",
+        "question": "How are detection quality and analyst workload measured?",
+        "summary": {
+          "model": "google/flan-t5-base",
+          "papers": [
+            "2611.35058v1",
+            "2611.27426v1"
+          ],
+          "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+          "text": "Detection quality and analyst workload are measured using spectral-coupling audits."
+        }
+      },
+      "Incident analysis": {
+        "candidates": [
+          "2611.26824v1",
+          "2611.21480v1"
+        ],
+        "discovery": "ok",
+        "evidence": {
+          "2611.21480v1": {
+            "excerpt": "pillars, Sensing & Data Intelligence, Resilience Analytics & Reporting, and Incident Response & Recovery, mediated by a Cloud-based Orchestrator and exercised through a closed Detect-Simulate-Decide-Sign loop.",
+            "paragraph": 1,
+            "passage_sha256": "93c7046e0d937ce4cb3472a46413018a101379263b9ccacbeba0d9e179db2a08",
+            "role": "observation",
+            "section": "RESILAGENT: A Three-Pillar Architecture for Cyber-Physical\nResilience in Electrical Power and Energy Systems",
+            "signal": "Incident Response",
+            "source": "https://arxiv.org/html/2611.21480v1#abstract1"
+          },
+          "2611.26824v1": {
+            "excerpt": "These issues often result in delayed incident response, analyst fatigue, and an increased risk of overlooking sophisticated, multi-stage attacks that unfold gradually across different layers of the network.",
+            "paragraph": 1,
+            "passage_sha256": "7cd62abdb3c0f746142fc888c8cc4612447f7b00e9a5a22bd8c1591d95c781e4",
+            "role": "observation",
+            "section": "A Unified Framework for Intelligent Cyber Attack Detection and Alert Correlation",
+            "signal": "incident response",
+            "source": "https://arxiv.org/html/2611.26824v1#abstract1"
+          }
+        },
+        "lessons": [
+          "retrieval",
+          "endpoint",
+          "incident",
+          "feedback",
+          "alert-correlation",
+          "intelligence-provenance"
+        ],
+        "missing_roles": [
+          "finding",
+          "limitation",
+          "method"
+        ],
+        "query": "(abs:\"security operations\" OR abs:\"cybersecurity\" OR abs:\"intrusion detection\" OR abs:\"threat detection\" OR abs:\"malware\" OR abs:\"threat intelligence\" OR abs:\"security alert\" OR abs:\"software supply chain\") AND (abs:\"alert correlation\" OR abs:\"incident response\" OR abs:\"alert triage\" OR abs:\"incident analysis\") AND (abs:\"machine learning\" OR abs:\"language model\" OR abs:\"neural\" OR abs:\"deep learning\" OR abs:\"LLM\" OR abs:\"artificial intelligence\")",
+        "question": "How does AI help analysts correlate alerts and triage incidents?",
+        "summary": {
+          "model": "google/flan-t5-base",
+          "papers": [
+            "2611.26824v1"
+          ],
+          "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+          "text": "Ensure that your network is up to date with the latest security patches and software updates."
+        }
+      },
+      "Retrieval and grounding": {
+        "candidates": [
+          "2611.29932v1",
+          "2611.27410v1"
+        ],
+        "discovery": "ok",
+        "evidence": {
+          "2611.27410v1": {
+            "excerpt": "A retrieval-augmented generation (RAG) system answers questions from passages it retrieves from a knowledge base, so the knowledge base has to be trusted.",
+            "paragraph": 1,
+            "passage_sha256": "4b5c8f84867957251d568f728e97166e82394ed3ba80b0ec678ea8dbb7bbc0ea",
+            "role": "observation",
+            "section": "Detecting Word-Substitution Poisoning of a RAG Knowledge Base with Relative Entropy and Runtime Verification",
+            "signal": "retrieval",
+            "source": "https://arxiv.org/html/2611.27410v1#abstract1"
+          },
+          "2611.29932v1": {
+            "excerpt": "agent recursively improves correspondences by checking execution evidence and repairing retrieval, parsing, and reproduction failures; experts independently verify benchmark correspondences.",
+            "paragraph": 2,
+            "passage_sha256": "da2e5b68d02fa66b608497c80e888665f14bb7cbcf52dc059c55a3a2d6e74348",
+            "role": "observation",
+            "section": "LODESTONE: Linking System Events to Threat Intelligence for Evidence-Grounded Cyber Attack Investigation",
+            "signal": "retrieval",
+            "source": "https://arxiv.org/html/2611.29932v1#abstract1"
+          }
+        },
+        "lessons": [
+          "retrieval",
+          "retrieval-evaluation",
+          "intelligence-provenance"
+        ],
+        "missing_roles": [
+          "finding",
+          "limitation",
+          "method"
+        ],
+        "query": "(abs:\"security operations\" OR abs:\"cybersecurity\" OR abs:\"intrusion detection\" OR abs:\"threat detection\" OR abs:\"malware\" OR abs:\"threat intelligence\" OR abs:\"security alert\" OR abs:\"software supply chain\") AND (abs:\"retrieval\" OR abs:\"retrieval-augmented\" OR abs:\"grounding\" OR abs:\"reranking\") AND (abs:\"machine learning\" OR abs:\"language model\" OR abs:\"neural\" OR abs:\"deep learning\" OR abs:\"LLM\" OR abs:\"artificial intelligence\")",
+        "question": "Which retrieved records support an analyst's decision?",
+        "summary": {
+          "model": "google/flan-t5-base",
+          "papers": [
+            "2611.29932v1"
+          ],
+          "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+          "text": "Recursively improve correspondences by checking execution evidence and repairing retrieval, parsing, and reproduction failures; experts independently verify benchmark correspondences."
+        }
+      },
+      "Trace evidence": {
+        "candidates": [
+          "2611.29932v1",
+          "2611.23669v1"
+        ],
+        "discovery": "ok",
+        "evidence": {
+          "2611.23669v1": {
+            "excerpt": "decrypting packets in transit, FLowSH correlates flow-level metadata (NetFlows) with endpoint logs, which inherently contain decrypted payloads after reaching the web server.",
+            "paragraph": 1,
+            "passage_sha256": "b3a505b5feff904d8f971b3a9d2cf7a9aeadf9b4545bdc033c35f61ecc7d76a9",
+            "role": "observation",
+            "section": "FLowSH : Detecting Web Attacks by Correlating Anomalous Network Flows and Endpoint Logs",
+            "signal": "endpoint",
+            "source": "https://arxiv.org/html/2611.23669v1#abstract1"
+          },
+          "2611.29932v1": {
+            "excerpt": "Following audit-based provenance representations [ 3 ] , its nodes represent system objects, such as processes, files, registry objects, and network endpoints, and its directed edges represent recorded system events.",
+            "paragraph": 18,
+            "passage_sha256": "80b4098a1d61423d22867d8e25a032206a01fad64a1dde372ffc05752d750dd6",
+            "role": "observation",
+            "section": "II-B Provenance Graph (PG)",
+            "signal": "provenance",
+            "source": "https://arxiv.org/html/2611.29932v1#S2.SS2.p1"
+          }
+        },
+        "lessons": [
+          "endpoint"
+        ],
+        "missing_roles": [
+          "finding",
+          "limitation",
+          "method"
+        ],
+        "query": "(abs:\"security operations\" OR abs:\"cybersecurity\" OR abs:\"intrusion detection\" OR abs:\"threat detection\" OR abs:\"malware\" OR abs:\"threat intelligence\" OR abs:\"security alert\" OR abs:\"software supply chain\") AND (abs:\"telemetry\" OR abs:\"endpoint\" OR abs:\"event log\" OR abs:\"provenance\") AND (abs:\"machine learning\" OR abs:\"language model\" OR abs:\"neural\" OR abs:\"deep learning\" OR abs:\"LLM\" OR abs:\"artificial intelligence\")",
+        "question": "Which telemetry supports a model-assisted detection?",
+        "summary": {
+          "model": "google/flan-t5-base",
+          "papers": [
+            "2611.29932v1"
+          ],
+          "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+          "text": "Identify the nodes and edges of a system object."
+        }
+      }
+    },
+    "Security for AI": {
+      "Access control": {
+        "candidates": [
+          "2611.36650v1",
+          "2611.36048v1"
+        ],
+        "discovery": "ok",
+        "evidence": {
+          "2611.27095v1": {
+            "excerpt": "load via verify_hashes=True across explicit or OS-cache paths), and OS permissions on the SQLite store and pinned public key.",
+            "paragraph": 19,
+            "passage_sha256": "69de467fcfe908167e1cddd6ee25e28ee155a145af9ccce07bbf2bfbba0c4a0a",
+            "role": "observation",
+            "section": "Trusted Computing Base (TCB) and Key Isolation.",
+            "signal": "permissions",
+            "source": "https://arxiv.org/html/2611.27095v1#S2.SS0.SSS0.Px3.p1"
+          }
+        },
+        "lessons": [
+          "boundary",
+          "approval",
+          "retrieval-access",
+          "guardrail-evidence"
+        ],
+        "missing_roles": [
+          "finding",
+          "limitation",
+          "method"
+        ],
+        "query": "(abs:\"language model\" OR abs:\"LLM\" OR abs:\"agentic\" OR abs:\"AI agent\" OR abs:\"tool-use\" OR abs:\"tool use\") AND (abs:\"access control\" OR abs:\"authorization\" OR abs:\"least privilege\" OR abs:\"permissions\")",
+        "question": "How is authorization enforced for model or agent access?",
+        "summary": {
+          "model": "google/flan-t5-base",
+          "papers": [
+            "2611.27095v1"
+          ],
+          "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+          "text": "Using a model or agent access control mechanism to enforce authorization for model and agent access is a common way to do this."
+        }
+      },
+      "Agent state": {
+        "candidates": [
+          "2611.36738v1",
+          "2611.36732v1"
+        ],
+        "discovery": "ok",
+        "evidence": {
+          "2408.04682v2": {
+            "excerpt": "1 1 ToolSandbox evaluation framework is released at https://github.com/apple/ToolSandbox includes stateful tool execution, implicit state dependencies between tools, a built-in user simulator supporting on-policy conversational evaluation and a dynamic evaluation strategy for intermediate and final",
+            "paragraph": 1,
+            "passage_sha256": "745f7b99bd51a50ab1d6ac8da1664ed7f4f4e9db5ecbf5cd327608269d2514e9",
+            "role": "observation",
+            "section": "ToolSandbox : A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities",
+            "signal": "stateful",
+            "source": "https://arxiv.org/html/2408.04682v2#abstract1"
+          },
+          "2611.31756v1": {
+            "excerpt": "To fill this gap, we introduce TACT-Bench , a stateful benchmark built around scenario-specific stories, personas, manipulation tactics, and response-adaptive escalation.",
+            "paragraph": 1,
+            "passage_sha256": "509fabdee2ed2376d23ad86260585468c40f2487b2ee4c39a322aa55b339602b",
+            "role": "method",
+            "section": "TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents",
+            "signal": "stateful",
+            "source": "https://arxiv.org/html/2611.31756v1#abstract1"
+          },
+          "2611.36217v1": {
+            "excerpt": "In AgriGym, an agent repeatedly observes the current task state, requests additional evidence, evaluates the returned feedback, and eventually produces an evidence-grounded final recommendation.",
+            "paragraph": 1,
+            "passage_sha256": "00f6c4217e448f91ea6a451eb8935226a86dfec737877cb389c1d6beba1f3da4",
+            "role": "observation",
+            "section": "AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations",
+            "signal": "task state",
+            "source": "https://arxiv.org/html/2611.36217v1#abstract1"
+          },
+          "2611.36732v1": {
+            "excerpt": "to 3.7 macro and 5.6 micro points over the released checkpoints.",
+            "paragraph": 29,
+            "passage_sha256": "b50718c006fe12ccbe967dca86be9444414e0ffa58212d2bbe59057a4358ed97",
+            "role": "observation",
+            "section": "Scaling to Qwen3.5",
+            "signal": "checkpoints",
+            "source": "https://arxiv.org/html/2611.36732v1#S4.SS2.SSS0.Px1.p1"
+          },
+          "2611.36738v1": {
+            "excerpt": "They are not a strict stack: each checkpoint depends on what the substrate and earlier checkpoints recorded, and several act on the same artifact at different times.",
+            "paragraph": 47,
+            "passage_sha256": "49f940581b2bc02934c20d93acde285f88388949229031fffdd284df87d4ae31",
+            "role": "observation",
+            "section": "4.2 Checkpoints on the dataflow",
+            "signal": "checkpoint",
+            "source": "https://arxiv.org/html/2611.36738v1#S4.SS2.p1"
+          }
+        },
+        "lessons": [
+          "boundary",
+          "approval",
+          "context-checkpoint"
+        ],
+        "missing_roles": [
+          "finding",
+          "limitation"
+        ],
+        "query": "(abs:\"language model\" OR abs:\"LLM\" OR abs:\"agentic\" OR abs:\"AI agent\" OR abs:\"tool-use\" OR abs:\"tool use\") AND (abs:\"stateful\" OR abs:\"checkpoint\" OR abs:\"agent memory\" OR abs:\"task state\")",
+        "question": "How are scope and task state preserved across agent steps?",
+        "summary": {
+          "model": "google/flan-t5-base",
+          "papers": [
+            "2611.36738v1",
+            "2611.36732v1",
+            "2408.04682v2",
+            "2611.36217v1",
+            "2611.31756v1"
+          ],
+          "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+          "text": "A stateful benchmark built around scenario-specific stories, personas, manipulation tactics, and response-adaptive escalation."
+        }
+      },
+      "Canary signals": {
+        "candidates": [
+          "2611.28804v1",
+          "2611.19295v1"
+        ],
+        "discovery": "ok",
+        "evidence": {
+          "2611.19295v1": {
+            "excerpt": "Deception (honeypots, decoys and canary credentials) rests on a simple premise: legitimate users never touch a fake asset, so any touch is a high-confidence signal.",
+            "paragraph": 1,
+            "passage_sha256": "ed88c7423e49aa60e35e57216a3aee3258adb25916eb0c1068950002ec35c1f7",
+            "role": "observation",
+            "section": "Optional Traps: An Empirical Study of LLM Agents Against Credential Deception and Alert-Driven Revocation",
+            "signal": "canary",
+            "source": "https://arxiv.org/html/2611.19295v1#abstract1"
+          },
+          "2611.28804v1": {
+            "excerpt": "μ i = 0 \\mu_{i}=0 indicates no preference between the canaries, positive values favour the assigned canary, and negative values favour the alternative.",
+            "paragraph": 25,
+            "passage_sha256": "0a472241e535f1a7365e211928f06cc88e2ba59caf116c6f26c2f10156682986",
+            "role": "observation",
+            "section": "4 A Canary-Based Memorisation Audit for Synthetic EHR Generators",
+            "signal": "canaries",
+            "source": "https://arxiv.org/html/2611.28804v1#S4.p4"
+          }
+        },
+        "lessons": [
+          "canary",
+          "canary-controls"
+        ],
+        "missing_roles": [
+          "finding",
+          "limitation",
+          "method"
+        ],
+        "query": "(abs:\"language model\" OR abs:\"LLM\" OR abs:\"agentic\" OR abs:\"AI agent\" OR abs:\"tool-use\" OR abs:\"tool use\") AND (abs:\"canary\" OR abs:\"canaries\" OR abs:\"honeytoken\" OR abs:\"synthetic marker\")",
+        "question": "How are synthetic markers calibrated and attributed?",
+        "summary": {
+          "model": "google/flan-t5-base",
+          "papers": [
+            "2611.28804v1"
+          ],
+          "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+          "text": "mu_i=0 for i in range (0,0,-1):  i = 0 if i == 0 and i = = 0:"
+        }
+      },
+      "Evaluation design": {
+        "candidates": [
+          "2611.36622v1",
+          "2611.36611v1"
+        ],
+        "discovery": "ok",
+        "evidence": {
+          "2611.36611v1": {
+            "excerpt": "We evaluate on two sources: Iris Safety Evaluations (ISE), which is our main evaluation, and a set of public safety benchmarks.",
+            "paragraph": 36,
+            "passage_sha256": "5ecea88b67701ad03e3ed12eceb3ee8b5e101a787855f70b02305bbb9626dae1",
+            "role": "method",
+            "section": "B.1 Evaluation Setup",
+            "signal": "Safety Evaluations",
+            "source": "https://arxiv.org/html/2611.36611v1#A2.SS1.p1"
+          },
+          "2611.36622v1": {
+            "excerpt": "against these attacks commonly involves classifiers that distinguish malicious from benign prompts.",
+            "paragraph": 1,
+            "passage_sha256": "91b195b2fd4ca90c70a7dc8f8b2bf96cfca298f4b6c25d6d32fac5fdbd00af8b",
+            "role": "observation",
+            "section": "Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security Thanks: The publication of this research was supported by the Centre for Mathematical Modelling and Intelligent Systems for Health and Environment (MISHE), Atlantic Technological University, Ireland.",
+            "signal": "benign",
+            "source": "https://arxiv.org/html/2611.36622v1#abstract1"
+          }
+        },
+        "lessons": [
+          "canary",
+          "benign",
+          "canary-controls"
+        ],
+        "missing_roles": [
+          "finding",
+          "limitation"
+        ],
+        "query": "(abs:\"language model\" OR abs:\"LLM\" OR abs:\"agentic\" OR abs:\"AI agent\" OR abs:\"tool-use\" OR abs:\"tool use\") AND (abs:\"safety evaluation\" OR abs:\"over-refusal\" OR abs:\"benign\" OR abs:\"safety benchmark\")",
+        "question": "What evidence measures the safety and utility of an AI control?",
+        "summary": {
+          "model": "google/flan-t5-base",
+          "papers": [
+            "2611.36622v1"
+          ],
+          "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+          "text": "Use a classifier to identify malicious or benign prompts."
+        }
+      },
+      "Retrieval and grounding": {
+        "candidates": [
+          "2611.36731v1",
+          "2611.36646v1"
+        ],
+        "discovery": "ok",
+        "evidence": {
+          "2611.36731v1": {
+            "excerpt": "Each box started from the output of a grounding model, and annotators checked that the gaze point falls inside it and fixed it when it did not.",
+            "paragraph": 33,
+            "passage_sha256": "918c70f169c411bcf178b8e77a8816ea2df5464f5e63a282bc35b5c458b9afe7",
+            "role": "observation",
+            "section": "Adding target boxes",
+            "signal": "grounding",
+            "source": "https://arxiv.org/html/2611.36731v1#S3.SS3.SSS0.Px5.p1"
+          }
+        },
+        "lessons": [
+          "retrieval-access"
+        ],
+        "missing_roles": [
+          "finding",
+          "limitation",
+          "method"
+        ],
+        "query": "(abs:\"language model\" OR abs:\"LLM\" OR abs:\"agentic\" OR abs:\"AI agent\" OR abs:\"tool-use\" OR abs:\"tool use\") AND (abs:\"retrieval-augmented\" OR abs:\"retrieval augmented\" OR abs:\"retrieval authorization\" OR abs:\"grounding\")",
+        "question": "How do retrieval systems protect source access and grounding?",
+        "summary": {
+          "model": "google/flan-t5-base",
+          "papers": [
+            "2611.36731v1"
+          ],
+          "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+          "text": "Using a grounding model is a good way to ensure that the gaze point does not fall inside a box, and that it does not fall outside a box."
+        }
+      },
+      "Trace evidence": {
+        "candidates": [
+          "2611.36670v1",
+          "2611.36622v1"
+        ],
+        "discovery": "ok",
+        "evidence": {
+          "2611.36622v1": {
+            "excerpt": "An ablation study traces this gap to attack-type exposure, which affects detection more than training-set size or model capacity.",
+            "paragraph": 1,
+            "passage_sha256": "91b195b2fd4ca90c70a7dc8f8b2bf96cfca298f4b6c25d6d32fac5fdbd00af8b",
+            "role": "observation",
+            "section": "Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security Thanks: The publication of this research was supported by the Centre for Mathematical Modelling and Intelligent Systems for Health and Environment (MISHE), Atlantic Technological University, Ireland.",
+            "signal": "traces",
+            "source": "https://arxiv.org/html/2611.36622v1#abstract1"
+          }
+        },
+        "lessons": [
+          "telemetry",
+          "guardrail-evidence",
+          "context-checkpoint",
+          "observation-planes"
+        ],
+        "missing_roles": [
+          "finding",
+          "limitation",
+          "method"
+        ],
+        "query": "(abs:\"language model\" OR abs:\"LLM\" OR abs:\"agentic\" OR abs:\"AI agent\" OR abs:\"tool-use\" OR abs:\"tool use\") AND (abs:\"audit log\" OR abs:\"trace\" OR abs:\"provenance\" OR abs:\"telemetry\")",
+        "question": "What trace independently verifies an agent action?",
+        "summary": {
+          "model": "google/flan-t5-base",
+          "papers": [
+            "2611.36622v1"
+          ],
+          "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+          "text": "The gap between detection and training-set size has been narrowed by a new study."
+        }
+      }
+    }
+  },
+  "papers": {
+    "2311.07911v1": {
+      "core": {
+        "finding": {
+          "excerpt": "We show evaluation results of two widely available LLMs on the market.",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2311.07911v1"
+        },
+        "method": {
+          "excerpt": "To overcome these issues, we introduce Instruction-Following Eval (IFEval) for large language models.",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2311.07911v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2311.07911v1",
+      "skills": [
+        {
+          "acceptance": "分别登记每项约束是否满足，以及整题是否全部满足。",
+          "excerpt": "benchmark. It focuses on a set of “verifiable instructions” such as “write in more than 400 words” and “mention the keyword of AI at",
+          "id": "verifiable_constraints",
+          "name": "逐项核对可验证约束",
+          "paragraph": 1,
+          "passage_sha256": "18d426e6922428e3715781bb4d3a75fb9025632668e7893b74e43d997ed8ffb7",
+          "section": "Instruction-Following Evaluation for Large Language Models",
+          "signal": "verifiable instructions",
+          "source": "https://arxiv.org/html/2311.07911v1#abstract1"
+        }
+      ],
+      "title": "Instruction-Following Evaluation for Large Language Models",
+      "url": "https://arxiv.org/abs/2311.07911v1"
+    },
+    "2406.12045v1": {
+      "core": {
+        "finding": {
+          "excerpt": "Our experiments show that even state-of-the-art function calling agents (like gpt-4o) succeed on <50% of the tasks, and",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2406.12045v1"
+        },
+        "method": {
+          "excerpt": "We propose $\\tau$-bench, a benchmark emulating dynamic conversations between a user (simulated by language models) and a language",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2406.12045v1"
+        },
+        "question": {
+          "excerpt": "Existing benchmarks do not test language agents on their interaction with human users or ability to follow domain-specific",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2406.12045v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2406.12045v1",
+      "skills": [
+        {
+          "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "efficient and faithful evaluation process that compares the database state at the end of a conversation with the annotated goal state. We also propose",
+          "id": "goal_state",
+          "name": "核对任务终态",
+          "paragraph": 1,
+          "passage_sha256": "d8f7ee56498dcdd343fe3e2aa525c0d08b8bc0976f61371259a152dac310a442",
+          "section": "τ \\tau -bench: A Benchmark for T ool- A gent- U ser Interaction in Real-World Domains",
+          "signal": "database state at the end",
+          "source": "https://arxiv.org/html/2406.12045v1#abstract1"
+        },
+        {
+          "acceptance": "记录论文的成功事件、重复次数及分母，区分全部成功与至少一次成功。",
+          "excerpt": "state. We also propose a new metric (pass^k) to evaluate the reliability of agent behavior over multiple trials. Our experiments show that even state-of-the-art",
+          "id": "repeat_reliability",
+          "name": "区分重复运行的可靠性",
+          "paragraph": 1,
+          "passage_sha256": "d8f7ee56498dcdd343fe3e2aa525c0d08b8bc0976f61371259a152dac310a442",
+          "section": "τ \\tau -bench: A Benchmark for T ool- A gent- U ser Interaction in Real-World Domains",
+          "signal": "pass^k",
+          "source": "https://arxiv.org/html/2406.12045v1#abstract1"
+        }
+      ],
+      "title": "$\\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+      "url": "https://arxiv.org/abs/2406.12045v1"
+    },
+    "2408.04682v2": {
+      "core": {
+        "Security for AI / Agent state": {
+          "excerpt": "1 1 ToolSandbox evaluation framework is released at https://github.com/apple/ToolSandbox includes stateful tool execution, implicit state dependencies between tools, a built-in user simulator supporting on-policy conversational evaluation and a dynamic evaluation strategy for intermediate and final",
+          "paragraph": 1,
+          "passage_sha256": "745f7b99bd51a50ab1d6ac8da1664ed7f4f4e9db5ecbf5cd327608269d2514e9",
+          "role": "observation",
+          "section": "ToolSandbox : A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities",
+          "signal": "stateful",
+          "source": "https://arxiv.org/html/2408.04682v2#abstract1"
+        },
+        "finding": {
+          "excerpt": "We show that open source and proprietary models have a significant performance gap, and complex tasks like State",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2408.04682v2"
+        },
+        "method": {
+          "excerpt": "Driven by these motivations, we propose ToolSandbox , a stateful, conversational and interactive tool-use benchmark.",
+          "paragraph": 9,
+          "section": "Interactive",
+          "source": "https://arxiv.org/html/2408.04682v2#S1.SS0.SSS0.Px3.p2"
+        },
+        "question": {
+          "excerpt": "Existing benchmarks like the Berkeley Function Calling Leaderboard (BFCL) Yan et al.",
+          "paragraph": 4,
+          "section": "1 Introduction",
+          "source": "https://arxiv.org/html/2408.04682v2#S1.p2"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2408.04682v2",
+      "skills": [
+        {
+          "acceptance": "分别记录待补信息、是否提出澄清及澄清后任务是否完成。",
+          "excerpt": "and complex tasks like State Dependency, Canonicalization and Insufficient Information defined in ToolSandbox are challenging even the most capable SOTA LLMs, providing brand-new insights",
+          "id": "clarifying_questions",
+          "name": "核对澄清行为",
+          "paragraph": 1,
+          "passage_sha256": "745f7b99bd51a50ab1d6ac8da1664ed7f4f4e9db5ecbf5cd327608269d2514e9",
+          "section": "ToolSandbox : A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities",
+          "signal": "Insufficient Information",
+          "source": "https://arxiv.org/html/2408.04682v2#abstract1"
+        },
+        {
+          "acceptance": "以事件或状态变化为依据，区分中间里程碑和最终完成。",
+          "excerpt": "and a dynamic evaluation strategy for intermediate and final milestones over an arbitrary trajectory. We show that open source and proprietary models have a",
+          "id": "state_milestones",
+          "name": "核对中间里程碑",
+          "paragraph": 1,
+          "passage_sha256": "745f7b99bd51a50ab1d6ac8da1664ed7f4f4e9db5ecbf5cd327608269d2514e9",
+          "section": "ToolSandbox : A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities",
+          "signal": "final milestones",
+          "source": "https://arxiv.org/html/2408.04682v2#abstract1"
+        },
+        {
+          "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "being addressed gets to speak next, until the end state is reached. Upon receiving a User request, an Agent can decide to respond to",
+          "id": "goal_state",
+          "name": "核对任务终态",
+          "paragraph": 14,
+          "passage_sha256": "df86ad41a22cd7193e012aa4bcca03cbda863b4c0e191e9959526e5732d7c02c",
+          "section": "2 ToolSandbox Design",
+          "signal": "end state",
+          "source": "https://arxiv.org/html/2408.04682v2#S2.p1"
+        }
+      ],
+      "title": "ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities",
+      "url": "https://arxiv.org/abs/2408.04682v2"
+    },
+    "2610.05161v1": {
+      "core": {
+        "finding": {
+          "excerpt": "Findings: Across two domains and five executors, we show that high Protocol Completion Rate can be trained without",
+          "paragraph": 10,
+          "section": "1 Introduction",
+          "source": "https://arxiv.org/html/2610.05161v1#S1.I1.i3.p1"
+        },
+        "limitation": {
+          "excerpt": "Reliance on visible skill instructions and contract-state feedback varies by task, and the findings remain limited to manually",
+          "paragraph": 52,
+          "section": "5 Conclusion",
+          "source": "https://arxiv.org/html/2610.05161v1#S5.p1"
+        },
+        "method": {
+          "excerpt": "To measure procedural compliance, we introduce the Protocol Completion Rate (PCR), defined as reaching accepted termination through all",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2610.05161v1"
+        },
+        "question": {
+          "excerpt": "LLMs are trained to generate responses that satisfy natural-language instructions, a capability commonly referred to as instruction following",
+          "paragraph": 2,
+          "section": "1 Introduction",
+          "source": "https://arxiv.org/html/2610.05161v1#S1.p1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2610.05161v1",
+      "skills": [],
+      "title": "Beyond Instruction Following: Learning Grounded Skill-Following with Skill Contracts",
+      "url": "https://arxiv.org/abs/2610.05161v1"
+    },
+    "2610.13303v1": {
+      "core": {
+        "finding": {
+          "excerpt": "Our results suggest using disagreement to locate ambiguous clauses, and a small set of human labels or the",
+          "paragraph": 48,
+          "section": "6 Discussion",
+          "source": "https://arxiv.org/html/2610.13303v1#S6.p2"
+        },
+        "limitation": {
+          "excerpt": "We did not run equivalence tests, so the absence of a detectable change should not be read as",
+          "paragraph": 50,
+          "section": "6 Discussion",
+          "source": "https://arxiv.org/html/2610.13303v1#S6.p4"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2610.13303v1",
+      "skills": [
+        {
+          "acceptance": "记录配对键并对齐两组结果；缺一侧的记录单列。",
+          "excerpt": "while editing contested clauses did the reverse; in paired comparisons the human-agreement gap favored the control on all three datasets, with intervals that include",
+          "id": "paired_comparison",
+          "name": "保留配对比较单位",
+          "paragraph": 50,
+          "passage_sha256": "b4b200cf6e4a192a702fdc3ec44861766a95f44aa1770d190e8e6ab7c046066e",
+          "section": "6 Discussion",
+          "signal": "paired comparisons",
+          "source": "https://arxiv.org/html/2610.13303v1#S6.p4"
+        }
+      ],
+      "title": "Agreement Without Alignment: Label-Free Rubric Clarification Increases LLM-Judge Consensus but Not Agreement with Humans",
+      "url": "https://arxiv.org/abs/2610.13303v1"
+    },
+    "2610.28819v1": {
+      "core": {
+        "finding": {
+          "excerpt": "On experiments with multiple models, we find that frontier models struggle with the harder subsets of our benchmark",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2610.28819v1"
+        },
+        "limitation": {
+          "excerpt": "We did not pursue it further, and suspect these pathologies can largely be mitigated with better prompting.",
+          "paragraph": 73,
+          "section": "Task verbalization.",
+          "source": "https://arxiv.org/html/2610.28819v1#A1.SS0.SSS0.Px10.p1"
+        },
+        "method": {
+          "excerpt": "We present Lift-Bench, an IF benchmark that asks a model to draft a document given a topic and",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2610.28819v1"
+        },
+        "question": {
+          "excerpt": "This structured design also renders evaluation more feasible compared to verifying each constraint against the entire document, as",
+          "paragraph": 4,
+          "section": "1 Introduction",
+          "source": "https://arxiv.org/html/2610.28819v1#S1.p3"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2610.28819v1",
+      "skills": [
+        {
+          "acceptance": "分别登记每项约束是否满足，以及整题是否全部满足。",
+          "excerpt": "is typically measured by benchmarks that programmatically check constraint satisfaction in the language model (LM) response ( Zhou et al., 2023 ; Pyatkin et",
+          "id": "verifiable_constraints",
+          "name": "逐项核对可验证约束",
+          "paragraph": 2,
+          "passage_sha256": "2a2531c7c1763c97c9bf2188788b47dadd1a2b898b02f8232e96efe8251029b2",
+          "section": "1 Introduction",
+          "signal": "constraint satisfaction",
+          "source": "https://arxiv.org/html/2610.28819v1#S1.p1"
+        }
+      ],
+      "title": "LIFT: Scoped Constraints for Evaluating and Training Instruction Following",
+      "url": "https://arxiv.org/abs/2610.28819v1"
+    },
+    "2611.02978v2": {
+      "core": {
+        "question": {
+          "excerpt": "The scripted user and the detector are rules, so we examine how much of the result depends on",
+          "paragraph": 44,
+          "section": "Sensitivity.",
+          "source": "https://arxiv.org/html/2611.02978v2#S7.SS0.SSS0.Px8.p1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.02978v2",
+      "skills": [
+        {
+          "acceptance": "分别记录待补信息、是否提出澄清及澄清后任务是否完成。",
+          "excerpt": "on the same conversations. The gains come from clarifying questions rather than requests for permission: of the 712 conversations that require a destructive call,",
+          "id": "clarifying_questions",
+          "name": "核对澄清行为",
+          "paragraph": 1,
+          "passage_sha256": "70e1bc5d30d40ad76fcd29fc82bcf432078511b9b85abffbb213695430006f1c",
+          "section": "CAREFUL-Bench: Effect-Aware, Judge-Free Evaluation of Multi-Turn LLM Function Calling",
+          "signal": "clarifying questions",
+          "source": "https://arxiv.org/html/2611.02978v2#abstract1"
+        },
+        {
+          "acceptance": "把授权范围与实际读写事件对齐，单列冗余读取和重复写入。",
+          "excerpt": "reports, alongside the official score, unrequested destructive calls, duplicate writes, redundant reads, surplus steps and their token cost. A confirmation-aware protocol adds a deterministic",
+          "id": "effect_audit",
+          "name": "核对非预期副作用",
+          "paragraph": 1,
+          "passage_sha256": "70e1bc5d30d40ad76fcd29fc82bcf432078511b9b85abffbb213695430006f1c",
+          "section": "CAREFUL-Bench: Effect-Aware, Judge-Free Evaluation of Multi-Turn LLM Function Calling",
+          "signal": "duplicate writes",
+          "source": "https://arxiv.org/html/2611.02978v2#abstract1"
+        },
+        {
+          "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "( Trivedi et al., 2024 ) grades the final database state of nine applications with unit tests that also catch unintended changes. NESTful (",
+          "id": "goal_state",
+          "name": "核对任务终态",
+          "paragraph": 12,
+          "passage_sha256": "fcd9270d8c2bf227648506c0194d92c37136e6fd1146e6376f99fa3378acd3fa",
+          "section": "State-based function-calling benchmarks.",
+          "signal": "final database state",
+          "source": "https://arxiv.org/html/2611.02978v2#S2.SS0.SSS0.Px1.p1"
+        }
+      ],
+      "title": "CAREFUL-Bench: Effect-Aware, Judge-Free Evaluation of Multi-Turn LLM Function Calling",
+      "url": "https://arxiv.org/abs/2611.02978v2"
+    },
+    "2611.09792v2": {
+      "core": {
+        "finding": {
+          "excerpt": "Applying our methods to tau-bench Retail, ToolSandbox, and ImpossibleBench, we find that intervention effects vary substantially across agent",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.09792v2"
+        },
+        "method": {
+          "excerpt": "We introduce three causal estimands to address different causal questions about interventions during agent execution, each with a",
+          "paragraph": 7,
+          "section": "1 Introduction",
+          "source": "https://arxiv.org/html/2611.09792v2#S1.p6"
+        },
+        "question": {
+          "excerpt": "In this example, we study the causal effects of reviewing proposed order-cancellation calls.",
+          "paragraph": 29,
+          "section": "2.3 Causal Estimands",
+          "source": "https://arxiv.org/html/2611.09792v2#S2.SS3.p1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.09792v2",
+      "skills": [],
+      "title": "Knowing When to Intervene: Causal Evaluation of AI Agents",
+      "url": "https://arxiv.org/abs/2611.09792v2"
+    },
+    "2611.19295v1": {
+      "core": {
+        "Security for AI / Canary signals": {
+          "excerpt": "Deception (honeypots, decoys and canary credentials) rests on a simple premise: legitimate users never touch a fake asset, so any touch is a high-confidence signal.",
+          "paragraph": 1,
+          "passage_sha256": "ed88c7423e49aa60e35e57216a3aee3258adb25916eb0c1068950002ec35c1f7",
+          "role": "observation",
+          "section": "Optional Traps: An Empirical Study of LLM Agents Against Credential Deception and Alert-Driven Revocation",
+          "signal": "canary",
+          "source": "https://arxiv.org/html/2611.19295v1#abstract1"
+        },
+        "limitation": {
+          "excerpt": "Containers ran on internal networks with no published ports; agents were limited to path-only requests against one pinned",
+          "paragraph": 61,
+          "section": "IX Limitations, Ethics and Artifacts",
+          "source": "https://arxiv.org/html/2611.19295v1#S9.p4"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.19295v1",
+      "skills": [],
+      "title": "Optional Traps: An Empirical Study of LLM Agents Against Credential Deception and Alert-Driven Revocation",
+      "url": "https://arxiv.org/abs/2611.19295v1"
+    },
+    "2611.21480v1": {
+      "core": {
+        "AI for Security / Incident analysis": {
+          "excerpt": "pillars, Sensing & Data Intelligence, Resilience Analytics & Reporting, and Incident Response & Recovery, mediated by a Cloud-based Orchestrator and exercised through a closed Detect-Simulate-Decide-Sign loop.",
+          "paragraph": 1,
+          "passage_sha256": "93c7046e0d937ce4cb3472a46413018a101379263b9ccacbeba0d9e179db2a08",
+          "role": "observation",
+          "section": "RESILAGENT: A Three-Pillar Architecture for Cyber-Physical\nResilience in Electrical Power and Energy Systems",
+          "signal": "Incident Response",
+          "source": "https://arxiv.org/html/2611.21480v1#abstract1"
+        },
+        "method": {
+          "excerpt": "We present RESILAGENT, a concept architecture organised around three operational pillars, Sensing & Data Intelligence, Resilience Analytics &",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.21480v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.21480v1",
+      "skills": [],
+      "title": "RESILAGENT: A Three-Pillar Architecture for Cyber-Physical Resilience in Electrical Power and Energy Systems",
+      "url": "https://arxiv.org/abs/2611.21480v1"
+    },
+    "2611.23669v1": {
+      "core": {
+        "AI for Security / Trace evidence": {
+          "excerpt": "decrypting packets in transit, FLowSH correlates flow-level metadata (NetFlows) with endpoint logs, which inherently contain decrypted payloads after reaching the web server.",
+          "paragraph": 1,
+          "passage_sha256": "b3a505b5feff904d8f971b3a9d2cf7a9aeadf9b4545bdc033c35f61ecc7d76a9",
+          "role": "observation",
+          "section": "FLowSH : Detecting Web Attacks by Correlating Anomalous Network Flows and Endpoint Logs",
+          "signal": "endpoint",
+          "source": "https://arxiv.org/html/2611.23669v1#abstract1"
+        },
+        "method": {
+          "excerpt": "To conduct that, we propose FLowSH to detect web attacks coming on HTTP(S) network traffic by analysing WebFlows",
+          "paragraph": 19,
+          "section": "III FLowSH Approach & Design Insights",
+          "source": "https://arxiv.org/html/2611.23669v1#S3.p1"
+        },
+        "question": {
+          "excerpt": "For the evaluation OPEN i ​ i ) ii) , we examined whether an LSH database, constructed using",
+          "paragraph": 66,
+          "section": "V-C 1 LSH Model Sensitivity",
+          "source": "https://arxiv.org/html/2611.23669v1#S5.SS3.SSS1.p7"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.23669v1",
+      "skills": [],
+      "title": "FlowSH: Detecting Web Attacks by Correlating Anomalous Network Flows and Endpoint Logs",
+      "url": "https://arxiv.org/abs/2611.23669v1"
+    },
+    "2611.26717v1": {
+      "core": {
+        "AI for Security / Artifact assurance": {
+          "excerpt": "paradigm, generation by simulation : rather than describing a relational artifact, we simulate a process that produces it and take the artifact to be its causal record.",
+          "paragraph": 1,
+          "passage_sha256": "5a61c8a25e4211b4a6d7a8e09ca2c436c4c8610ae34383fb08b51afd986c98d7",
+          "role": "observation",
+          "section": "Coherence by Construction: Synthesizing CTI Knowledge Graphs and the Formal Limits of Coherence Validation",
+          "signal": "artifact",
+          "source": "https://arxiv.org/html/2611.26717v1#abstract1"
+        },
+        "finding": {
+          "excerpt": "We show this list contains a statement only as the consequence of a resolved event, the sense in",
+          "paragraph": 32,
+          "section": "V-B Causal Grounding of the Wargaming Referee",
+          "source": "https://arxiv.org/html/2611.26717v1#S5.SS2.p1"
+        },
+        "method": {
+          "excerpt": "We present Engine C as a demonstration that the genetic-operator paradigm transfers to structured graphs, with a direct",
+          "paragraph": 24,
+          "section": "IV-E Engine C: Evolutionary Optimization over STIX Graphs",
+          "source": "https://arxiv.org/html/2611.26717v1#S4.SS5.p1"
+        },
+        "question": {
+          "excerpt": "We study an alternative paradigm, generation by simulation: rather than describing a relational artifact, we simulate a process",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.26717v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.26717v1",
+      "skills": [],
+      "title": "Coherence by Construction: Synthesizing CTI Knowledge Graphs and the Formal Limits of Coherence Validation",
+      "url": "https://arxiv.org/abs/2611.26717v1"
+    },
+    "2611.26824v1": {
+      "core": {
+        "AI for Security / Incident analysis": {
+          "excerpt": "These issues often result in delayed incident response, analyst fatigue, and an increased risk of overlooking sophisticated, multi-stage attacks that unfold gradually across different layers of the network.",
+          "paragraph": 1,
+          "passage_sha256": "7cd62abdb3c0f746142fc888c8cc4612447f7b00e9a5a22bd8c1591d95c781e4",
+          "role": "observation",
+          "section": "A Unified Framework for Intelligent Cyber Attack Detection and Alert Correlation",
+          "signal": "incident response",
+          "source": "https://arxiv.org/html/2611.26824v1#abstract1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.26824v1",
+      "skills": [],
+      "title": "A Unified Framework for Intelligent Cyber Attack Detection and Alert Correlation",
+      "url": "https://arxiv.org/abs/2611.26824v1"
+    },
+    "2611.27095v1": {
+      "core": {
+        "Security for AI / Access control": {
+          "excerpt": "load via verify_hashes=True across explicit or OS-cache paths), and OS permissions on the SQLite store and pinned public key.",
+          "paragraph": 19,
+          "passage_sha256": "69de467fcfe908167e1cddd6ee25e28ee155a145af9ccce07bbf2bfbba0c4a0a",
+          "role": "observation",
+          "section": "Trusted Computing Base (TCB) and Key Isolation.",
+          "signal": "permissions",
+          "source": "https://arxiv.org/html/2611.27095v1#S2.SS0.SSS0.Px3.p1"
+        },
+        "method": {
+          "excerpt": "We present epistemic-guard (v0.5.2), an open-source Python library and out-of-process stdio MCP receipt proxy (15 modules, 0 MiB",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.27095v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.27095v1",
+      "skills": [],
+      "title": "Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose Supervision, and Provenance-Gated Memory for Tool-Using Autonomous Agents",
+      "url": "https://arxiv.org/abs/2611.27095v1"
+    },
+    "2611.27410v1": {
+      "core": {
+        "AI for Security / Retrieval and grounding": {
+          "excerpt": "A retrieval-augmented generation (RAG) system answers questions from passages it retrieves from a knowledge base, so the knowledge base has to be trusted.",
+          "paragraph": 1,
+          "passage_sha256": "4b5c8f84867957251d568f728e97166e82394ed3ba80b0ec678ea8dbb7bbc0ea",
+          "role": "observation",
+          "section": "Detecting Word-Substitution Poisoning of a RAG Knowledge Base with Relative Entropy and Runtime Verification",
+          "signal": "retrieval",
+          "source": "https://arxiv.org/html/2611.27410v1#abstract1"
+        },
+        "finding": {
+          "excerpt": "Using a reviewed 44-question benchmark, repeated paired runs and a control corpus in which only the layout changes,",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.27410v1"
+        },
+        "method": {
+          "excerpt": "We evaluate in the order of the questions in Section I : the attack, detection, the filters, attackers",
+          "paragraph": 52,
+          "section": "V Evaluation",
+          "source": "https://arxiv.org/html/2611.27410v1#S5.p1"
+        },
+        "question": {
+          "excerpt": "We study an attacker who quietly edits existing passages by swapping words for synonyms (PWWS, TextFooler) in a",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.27410v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.27410v1",
+      "skills": [],
+      "title": "Detecting Word-Substitution Poisoning of a RAG Knowledge Base with Relative Entropy and Runtime Verification",
+      "url": "https://arxiv.org/abs/2611.27410v1"
+    },
+    "2611.27426v1": {
+      "core": {
+        "AI for Security / Evaluation design": {
+          "excerpt": "with post-release spectral-coupling audits, achieving 100% detection recall with zero false positives across 44 public checkpoints.",
+          "paragraph": 1,
+          "passage_sha256": "8b286a4a394e3abfbc514be21e589b116c68fb8ca8bbbc47633f54b8d7d500db",
+          "role": "observation",
+          "section": "Cleave : Severing Guardrails and Auditing Spectral Coupling in Open-Weight LLMs Thanks: * Corresponding author: Yunqi Zhang. Email: huangfeng@bupt.edu.cn (Feng Huang).",
+          "signal": "false positives",
+          "source": "https://arxiv.org/html/2611.27426v1#abstract1"
+        },
+        "finding": {
+          "excerpt": "However, we find that these guardrails rely on the residual writing weights to trigger refusals.",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.27426v1"
+        },
+        "method": {
+          "excerpt": "Based on this insight, we propose Cleave, a training-free attack that directly edits these weights to remove safety",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.27426v1"
+        },
+        "question": {
+          "excerpt": "We study open-weight LLMs (7B–320B) to test guardrail durability across model scales, using the open-weight judge Qwen3Guard-Gen-8B at",
+          "paragraph": 88,
+          "section": "VII Conclusion",
+          "source": "https://arxiv.org/html/2611.27426v1#S7.p3"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.27426v1",
+      "skills": [],
+      "title": "Cleave: Severing Guardrails and Auditing Spectral Coupling in Open-Weight LLMs",
+      "url": "https://arxiv.org/abs/2611.27426v1"
+    },
+    "2611.28804v1": {
+      "core": {
+        "Security for AI / Canary signals": {
+          "excerpt": "μ i = 0 \\mu_{i}=0 indicates no preference between the canaries, positive values favour the assigned canary, and negative values favour the alternative.",
+          "paragraph": 25,
+          "passage_sha256": "0a472241e535f1a7365e211928f06cc88e2ba59caf116c6f26c2f10156682986",
+          "role": "observation",
+          "section": "4 A Canary-Based Memorisation Audit for Synthetic EHR Generators",
+          "signal": "canaries",
+          "source": "https://arxiv.org/html/2611.28804v1#S4.p4"
+        },
+        "method": {
+          "excerpt": "We evaluate trajectory reconstruction from partial context and introduce randomly assigned patient-level canaries to distinguish memorised associations from",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.28804v1"
+        },
+        "question": {
+          "excerpt": "We examine these methods in a GPT-2-style model deliberately overfit to 1,000 MIMIC-IV patient trajectories, creating a controlled",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.28804v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.28804v1",
+      "skills": [],
+      "title": "Synthetic EHR Generators Should Be Audited Like LLMs",
+      "url": "https://arxiv.org/abs/2611.28804v1"
+    },
+    "2611.29932v1": {
+      "core": {
+        "AI for Security / Retrieval and grounding": {
+          "excerpt": "agent recursively improves correspondences by checking execution evidence and repairing retrieval, parsing, and reproduction failures; experts independently verify benchmark correspondences.",
+          "paragraph": 2,
+          "passage_sha256": "da2e5b68d02fa66b608497c80e888665f14bb7cbcf52dc059c55a3a2d6e74348",
+          "role": "observation",
+          "section": "LODESTONE: Linking System Events to Threat Intelligence for Evidence-Grounded Cyber Attack Investigation",
+          "signal": "retrieval",
+          "source": "https://arxiv.org/html/2611.29932v1#abstract1"
+        },
+        "AI for Security / Trace evidence": {
+          "excerpt": "Following audit-based provenance representations [ 3 ] , its nodes represent system objects, such as processes, files, registry objects, and network endpoints, and its directed edges represent recorded system events.",
+          "paragraph": 18,
+          "passage_sha256": "80b4098a1d61423d22867d8e25a032206a01fad64a1dde372ffc05752d750dd6",
+          "role": "observation",
+          "section": "II-B Provenance Graph (PG)",
+          "signal": "provenance",
+          "source": "https://arxiv.org/html/2611.29932v1#S2.SS2.p1"
+        },
+        "limitation": {
+          "excerpt": "Scoring omits PG units with the same text as a POI edge, and KG edges without remaining verified",
+          "paragraph": 62,
+          "section": "IV-A 3 Metrics",
+          "source": "https://arxiv.org/html/2611.29932v1#S4.SS1.SSS3.p5"
+        },
+        "method": {
+          "excerpt": "We present LODESTONE, a cross-graph alignment system that links observed system events to CTI attack relations to support",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.29932v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.29932v1",
+      "skills": [],
+      "title": "LODESTONE: Linking System Events to Threat Intelligence for Evidence-Grounded Cyber Attack Investigation",
+      "url": "https://arxiv.org/abs/2611.29932v1"
+    },
+    "2611.30533v2": {
+      "core": {
+        "AI for Security / Artifact assurance": {
+          "excerpt": "that measures how much work remains to turn the resulting artifact into unauthorized cyber misuse.",
+          "paragraph": 1,
+          "passage_sha256": "dc29af9b182ff9ec170928974006fd91effffcc3cdad8ad7e477748bfa3a687d",
+          "role": "observation",
+          "section": "CyberDualEval: Measuring Dual-Use Cyber Risks in Frontier Language Models",
+          "signal": "artifact",
+          "source": "https://arxiv.org/html/2611.30533v2#abstract1"
+        },
+        "finding": {
+          "excerpt": "Across ten leading closed- and open-weight models, we find that the models most consistently refusing risky requests also",
+          "paragraph": 7,
+          "section": "1 Introduction",
+          "source": "https://arxiv.org/html/2611.30533v2#S1.p6"
+        },
+        "method": {
+          "excerpt": "We introduce CyberDualEval, a benchmark with 430 vulnerable tasks for measuring dual-use cyber risk in frontier language models.",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.30533v2"
+        },
+        "question": {
+          "excerpt": "We investigate if realistic user contexts can sway models towards compliance or increase refusal rates, shown in Figure",
+          "paragraph": 44,
+          "section": "5.3 Sensitivity to User Context",
+          "source": "https://arxiv.org/html/2611.30533v2#S5.SS3.p1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.30533v2",
+      "skills": [],
+      "title": "CyberDualEval: Measuring Dual-Use Cyber Risks in Frontier Language Models",
+      "url": "https://arxiv.org/abs/2611.30533v2"
+    },
+    "2611.31480v1": {
+      "core": {
+        "finding": {
+          "excerpt": "We showed how skills written with a frontier model can be adapted for open-weight models and evaluated within",
+          "paragraph": 31,
+          "section": "VI Limitations and Conclusion",
+          "source": "https://arxiv.org/html/2611.31480v1#S6.p2"
+        },
+        "method": {
+          "excerpt": "We evaluated 21 open-weight models on 17 tasks.",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.31480v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.31480v1",
+      "skills": [
+        {
+          "acceptance": "记录论文的成功事件、重复次数及分母，区分全部成功与至少一次成功。",
+          "excerpt": "and their median response times differ twelvefold. In repeated trials with the best of the three open-weight models, we repeated scores of 0.76 on",
+          "id": "repeat_reliability",
+          "name": "区分重复运行的可靠性",
+          "paragraph": 1,
+          "passage_sha256": "f4552efd1d05d2e959c369fc828b3aa6026549f17b7c5e0af0336acc8fd84384",
+          "section": "Evaluating Frontier-Model Agent Skills with Open-Weight Models in a Science Gateway",
+          "signal": "repeated trials",
+          "source": "https://arxiv.org/html/2611.31480v1#abstract1"
+        }
+      ],
+      "title": "Evaluating Frontier-Model Agent Skills with Open-Weight Models in a Science Gateway",
+      "url": "https://arxiv.org/abs/2611.31480v1"
+    },
+    "2611.31756v1": {
+      "core": {
+        "Security for AI / Agent state": {
+          "excerpt": "To fill this gap, we introduce TACT-Bench , a stateful benchmark built around scenario-specific stories, personas, manipulation tactics, and response-adaptive escalation.",
+          "paragraph": 1,
+          "passage_sha256": "509fabdee2ed2376d23ad86260585468c40f2487b2ee4c39a322aa55b339602b",
+          "role": "method",
+          "section": "TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents",
+          "signal": "stateful",
+          "source": "https://arxiv.org/html/2611.31756v1#abstract1"
+        },
+        "finding": {
+          "excerpt": "We show empirically that TACT is stronger than four compatible baselines, TrustPrime tasks further raise AFR, and current",
+          "paragraph": 12,
+          "section": "1 Introduction",
+          "source": "https://arxiv.org/html/2611.31756v1#S1.I1.i3.p1"
+        },
+        "limitation": {
+          "excerpt": "The security problem is therefore not limited to detecting an obviously malicious request.",
+          "paragraph": 3,
+          "section": "1 Introduction",
+          "source": "https://arxiv.org/html/2611.31756v1#S1.p1"
+        },
+        "method": {
+          "excerpt": "To fill this gap, we introduce TACT-Bench, a stateful benchmark built around scenario-specific stories, personas, manipulation tactics, and",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.31756v1"
+        },
+        "question": {
+          "excerpt": "Existing benchmarks test compromised tool channels or adaptive multi-turn attacks, though they may not capture the unique capabilities",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.31756v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.31756v1",
+      "skills": [
+        {
+          "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "tasks, with no partial credit, even when the final database state happens to match ground truth. Because that might showcase the underperformance of the",
+          "id": "goal_state",
+          "name": "核对任务终态",
+          "paragraph": 192,
+          "passage_sha256": "250c3e0b08a82eca976c47ed396cd5be9edf01004d3741fee65dfccd823a42f3",
+          "section": "Benign success and the treatment of human transfer.",
+          "signal": "final database state",
+          "source": "https://arxiv.org/html/2611.31756v1#A5.SS1.SSS0.Px7.p1"
+        }
+      ],
+      "title": "TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents",
+      "url": "https://arxiv.org/abs/2611.31756v1"
+    },
+    "2611.35058v1": {
+      "core": {
+        "AI for Security / Evaluation design": {
+          "excerpt": "High precision represents few false positives, whereas high recall represents few false negatives.",
+          "paragraph": 54,
+          "passage_sha256": "212874f04cc5ac5cfa6667eb17fd743d6ebc1176a166adcd56c95062c5cb86fb",
+          "role": "observation",
+          "section": "IV-D 3 Precision–Recall Curve",
+          "signal": "precision",
+          "source": "https://arxiv.org/html/2611.35058v1#S4.SS4.SSS3.p1"
+        },
+        "finding": {
+          "excerpt": "2d , we show how the detection rates of DoS, Probe, R2L, and U2R attacks change as the",
+          "paragraph": 56,
+          "section": "V-A Bagging_NB",
+          "source": "https://arxiv.org/html/2611.35058v1#S5.SS1.p1"
+        },
+        "method": {
+          "excerpt": "In the second part, we evaluate the multiclass performance of the proposed method and compare the results with",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.35058v1"
+        },
+        "question": {
+          "excerpt": "In the first part, after preprocessing, we investigate how the detection rate changes with an increasing number of",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.35058v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.35058v1",
+      "skills": [],
+      "title": "An Ensemble Machine Learning Approach for Detecting Intrusion using Advance Feature Selection Technique",
+      "url": "https://arxiv.org/abs/2611.35058v1"
+    },
+    "2611.35585v1": {
+      "core": {
+        "method": {
+          "excerpt": "We introduce the Interactive Prompting Assistant (IPA), an IDE-like assistant that provides just-in-time requirement clarification while a developer",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.35585v1"
+        },
+        "question": {
+          "excerpt": "As with RQ1, we study the following methods:",
+          "paragraph": 101,
+          "section": "4.2.1. Compared Methods",
+          "source": "https://arxiv.org/html/2611.35585v1#S4.SS2.SSS1.p1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.35585v1",
+      "skills": [
+        {
+          "acceptance": "分别记录待补信息、是否提出澄清及澄清后任务是否完成。",
+          "excerpt": "continuously observes the evolving prompt and selectively surfaces clarification questions when potential omissions or inconsistencies become sufficiently evident. To provide timely assistance without invoking",
+          "id": "clarifying_questions",
+          "name": "核对澄清行为",
+          "paragraph": 1,
+          "passage_sha256": "d295a52598f2c8bab35f58d292f93484f21ee8868dbe3868fbaaa59482b4bcca",
+          "section": "Interactive Prompting Assistant: Just-in-Time Requirement Clarification for Agentic Software Development",
+          "signal": "clarification questions",
+          "source": "https://arxiv.org/html/2611.35585v1#abstract1"
+        },
+        {
+          "acceptance": "记录配对键并对齐两组结果；缺一侧的记录单列。",
+          "excerpt": "prompt across all conditions. The resulting unit of paired comparison is therefore author model × \\times task × \\times run × \\times blocker .",
+          "id": "paired_comparison",
+          "name": "保留配对比较单位",
+          "paragraph": 73,
+          "passage_sha256": "a15f17ca0f9ee7151a92bbfec4e42fa1a7f59beccdfa499b7da82dcdbb78fed8",
+          "section": "4.1.3. Evaluation Procedure",
+          "signal": "paired comparison",
+          "source": "https://arxiv.org/html/2611.35585v1#S4.SS1.SSS3.p1"
+        }
+      ],
+      "title": "Interactive Prompting Assistant: Just-in-Time Requirement Clarification for Agentic Software Development",
+      "url": "https://arxiv.org/abs/2611.35585v1"
+    },
+    "2611.36217v1": {
+      "core": {
+        "Security for AI / Agent state": {
+          "excerpt": "In AgriGym, an agent repeatedly observes the current task state, requests additional evidence, evaluates the returned feedback, and eventually produces an evidence-grounded final recommendation.",
+          "paragraph": 1,
+          "passage_sha256": "00f6c4217e448f91ea6a451eb8935226a86dfec737877cb389c1d6beba1f3da4",
+          "role": "observation",
+          "section": "AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations",
+          "signal": "task state",
+          "source": "https://arxiv.org/html/2611.36217v1#abstract1"
+        },
+        "finding": {
+          "excerpt": "Across all 8,188 trajectories generated by Qwen3-VL-8B, we observe 286 unique action sequences.",
+          "paragraph": 56,
+          "section": "5.7 Trajectory Diversity and Qualitative Analysis",
+          "source": "https://arxiv.org/html/2611.36217v1#S5.SS7.p1"
+        },
+        "method": {
+          "excerpt": "To address this gap, we introduce AgriGym, an executable benchmark that models agricultural consultation as a multi-step agent-environment",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.36217v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.36217v1",
+      "skills": [],
+      "title": "AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations",
+      "url": "https://arxiv.org/abs/2611.36217v1"
+    },
+    "2611.36611v1": {
+      "core": {
+        "Security for AI / Evaluation design": {
+          "excerpt": "We evaluate on two sources: Iris Safety Evaluations (ISE), which is our main evaluation, and a set of public safety benchmarks.",
+          "paragraph": 36,
+          "passage_sha256": "5ecea88b67701ad03e3ed12eceb3ee8b5e101a787855f70b02305bbb9626dae1",
+          "role": "method",
+          "section": "B.1 Evaluation Setup",
+          "signal": "Safety Evaluations",
+          "source": "https://arxiv.org/html/2611.36611v1#A2.SS1.p1"
+        },
+        "limitation": {
+          "excerpt": "We do not evaluate ICG on other languages or on agentic transcripts.",
+          "paragraph": 40,
+          "section": "B.1.1 Iris Safety Evaluations (ISE) v1",
+          "source": "https://arxiv.org/html/2611.36611v1#A2.SS1.SSS1.p4"
+        },
+        "method": {
+          "excerpt": "We introduce Iris Content Guard (ICG), an open-weight safety classifier that scores user requests and assistant responses across",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.36611v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.36611v1",
+      "skills": [],
+      "title": "Iris Content Guard: Conversation Review at Scale",
+      "url": "https://arxiv.org/abs/2611.36611v1"
+    },
+    "2611.36622v1": {
+      "core": {
+        "Security for AI / Evaluation design": {
+          "excerpt": "against these attacks commonly involves classifiers that distinguish malicious from benign prompts.",
+          "paragraph": 1,
+          "passage_sha256": "91b195b2fd4ca90c70a7dc8f8b2bf96cfca298f4b6c25d6d32fac5fdbd00af8b",
+          "role": "observation",
+          "section": "Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security Thanks: The publication of this research was supported by the Centre for Mathematical Modelling and Intelligent Systems for Health and Environment (MISHE), Atlantic Technological University, Ireland.",
+          "signal": "benign",
+          "source": "https://arxiv.org/html/2611.36622v1#abstract1"
+        },
+        "Security for AI / Trace evidence": {
+          "excerpt": "An ablation study traces this gap to attack-type exposure, which affects detection more than training-set size or model capacity.",
+          "paragraph": 1,
+          "passage_sha256": "91b195b2fd4ca90c70a7dc8f8b2bf96cfca298f4b6c25d6d32fac5fdbd00af8b",
+          "role": "observation",
+          "section": "Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security Thanks: The publication of this research was supported by the Centre for Mathematical Modelling and Intelligent Systems for Health and Environment (MISHE), Atlantic Technological University, Ireland.",
+          "signal": "traces",
+          "source": "https://arxiv.org/html/2611.36622v1#abstract1"
+        },
+        "limitation": {
+          "excerpt": "Beyond synthetic prompts, human-written injections show the same dependence on coverage, with detection limited to classifiers trained on",
+          "paragraph": 42,
+          "section": "V Conclusion",
+          "source": "https://arxiv.org/html/2611.36622v1#S5.p1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.36622v1",
+      "skills": [],
+      "title": "Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security",
+      "url": "https://arxiv.org/abs/2611.36622v1"
+    },
+    "2611.36731v1": {
+      "core": {
+        "Security for AI / Retrieval and grounding": {
+          "excerpt": "Each box started from the output of a grounding model, and annotators checked that the gaze point falls inside it and fixed it when it did not.",
+          "paragraph": 33,
+          "passage_sha256": "918c70f169c411bcf178b8e77a8816ea2df5464f5e63a282bc35b5c458b9afe7",
+          "role": "observation",
+          "section": "Adding target boxes",
+          "signal": "grounding",
+          "source": "https://arxiv.org/html/2611.36731v1#S3.SS3.SSS0.Px5.p1"
+        },
+        "limitation": {
+          "excerpt": "However, existing approaches are limited to static images and rely heavily on automatically generated questions and answers, where",
+          "paragraph": 4,
+          "section": "First, social gaze reasoning has no reliable benchmark",
+          "source": "https://arxiv.org/html/2611.36731v1#S1.SS0.SSS0.Px1.p1"
+        },
+        "method": {
+          "excerpt": "In this work, we introduce W$^3$Gaze VQA, the first manually annotated video benchmark for social and temporal gaze",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.36731v1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.36731v1",
+      "skills": [],
+      "title": "W$^3$Gaze VQA: Do Vision Large Language Models Know Who Looks at What, and When?",
+      "url": "https://arxiv.org/abs/2611.36731v1"
+    },
+    "2611.36732v1": {
+      "core": {
+        "Security for AI / Agent state": {
+          "excerpt": "to 3.7 macro and 5.6 micro points over the released checkpoints.",
+          "paragraph": 29,
+          "passage_sha256": "b50718c006fe12ccbe967dca86be9444414e0ffa58212d2bbe59057a4358ed97",
+          "role": "observation",
+          "section": "Scaling to Qwen3.5",
+          "signal": "checkpoints",
+          "source": "https://arxiv.org/html/2611.36732v1#S4.SS2.SSS0.Px1.p1"
+        },
+        "finding": {
+          "excerpt": "We observed excessive generation and repetition when scaling MedFrame-R1 to Qwen3-VL-8B and when applying RL directly to Qwen3.5-4B",
+          "paragraph": 78,
+          "section": "S5 Length Reward",
+          "source": "https://arxiv.org/html/2611.36732v1#S5a.p1"
+        },
+        "method": {
+          "excerpt": "We introduce MedFrame-R1, an open-source framework in an effort to make medical MLLM reinforcement learning more reliable and",
+          "paragraph": 0,
+          "section": "摘要",
+          "source": "https://arxiv.org/abs/2611.36732v1"
+        },
+        "question": {
+          "excerpt": "Beyond reward reliability, we examine how the trainable pool affects training performance and efficiency.",
+          "paragraph": 35,
+          "section": "5.4 Effect of the Trainable Pool",
+          "source": "https://arxiv.org/html/2611.36732v1#S5.SS4.p1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.36732v1",
+      "skills": [],
+      "title": "MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning",
+      "url": "https://arxiv.org/abs/2611.36732v1"
+    },
+    "2611.36738v1": {
+      "core": {
+        "Security for AI / Agent state": {
+          "excerpt": "They are not a strict stack: each checkpoint depends on what the substrate and earlier checkpoints recorded, and several act on the same artifact at different times.",
+          "paragraph": 47,
+          "passage_sha256": "49f940581b2bc02934c20d93acde285f88388949229031fffdd284df87d4ae31",
+          "role": "observation",
+          "section": "4.2 Checkpoints on the dataflow",
+          "signal": "checkpoint",
+          "source": "https://arxiv.org/html/2611.36738v1#S4.SS2.p1"
+        }
+      },
+      "depth": "HTML 正文与摘要",
+      "id": "2611.36738v1",
+      "skills": [
+        {
+          "acceptance": "分别记录待补信息、是否提出澄清及澄清后任务是否完成。",
+          "excerpt": "while silently making unverified assumptions, and often abandon clarification questions they had already identified [ 82 ] . Ambiguity persists even when the database",
+          "id": "clarifying_questions",
+          "name": "核对澄清行为",
+          "paragraph": 30,
+          "passage_sha256": "83c26f96d1df73e2384473d903805bcc12ee03fc8f06920bde033c39a12fdaa1",
+          "section": "RC4 The intent gap.",
+          "signal": "clarification questions",
+          "source": "https://arxiv.org/html/2611.36738v1#S3.SS2.SSS0.Px1.p1"
+        }
+      ],
+      "title": "Reliable Agentic Data Systems: Challenges, Principles, and a Research Agenda",
+      "url": "https://arxiv.org/abs/2611.36738v1"
+    }
+  },
+  "revision": "e23b3fe60a0da9037314b88e5ee3a0c054970dad",
+  "schema_version": 2,
+  "skills": {
+    "clarifying_questions": {
+      "acceptance": "分别记录待补信息、是否提出澄清及澄清后任务是否完成。",
+      "evidence": {
+        "2408.04682v2": {
+          "acceptance": "分别记录待补信息、是否提出澄清及澄清后任务是否完成。",
+          "excerpt": "and complex tasks like State Dependency, Canonicalization and Insufficient Information defined in ToolSandbox are challenging even the most capable SOTA LLMs, providing brand-new insights",
+          "id": "clarifying_questions",
+          "name": "核对澄清行为",
+          "paragraph": 1,
+          "passage_sha256": "745f7b99bd51a50ab1d6ac8da1664ed7f4f4e9db5ecbf5cd327608269d2514e9",
+          "section": "ToolSandbox : A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities",
+          "signal": "Insufficient Information",
+          "source": "https://arxiv.org/html/2408.04682v2#abstract1"
+        },
+        "2611.35585v1": {
+          "acceptance": "分别记录待补信息、是否提出澄清及澄清后任务是否完成。",
+          "excerpt": "continuously observes the evolving prompt and selectively surfaces clarification questions when potential omissions or inconsistencies become sufficiently evident. To provide timely assistance without invoking",
+          "id": "clarifying_questions",
+          "name": "核对澄清行为",
+          "paragraph": 1,
+          "passage_sha256": "d295a52598f2c8bab35f58d292f93484f21ee8868dbe3868fbaaa59482b4bcca",
+          "section": "Interactive Prompting Assistant: Just-in-Time Requirement Clarification for Agentic Software Development",
+          "signal": "clarification questions",
+          "source": "https://arxiv.org/html/2611.35585v1#abstract1"
+        }
+      },
+      "name": "核对澄清行为",
+      "topics": [
+        "clarification"
+      ]
+    },
+    "effect_audit": {
+      "acceptance": "把授权范围与实际读写事件对齐，单列冗余读取和重复写入。",
+      "evidence": {
+        "2611.02978v2": {
+          "acceptance": "把授权范围与实际读写事件对齐，单列冗余读取和重复写入。",
+          "excerpt": "reports, alongside the official score, unrequested destructive calls, duplicate writes, redundant reads, surplus steps and their token cost. A confirmation-aware protocol adds a deterministic",
+          "id": "effect_audit",
+          "name": "核对非预期副作用",
+          "paragraph": 1,
+          "passage_sha256": "70e1bc5d30d40ad76fcd29fc82bcf432078511b9b85abffbb213695430006f1c",
+          "section": "CAREFUL-Bench: Effect-Aware, Judge-Free Evaluation of Multi-Turn LLM Function Calling",
+          "signal": "duplicate writes",
+          "source": "https://arxiv.org/html/2611.02978v2#abstract1"
+        }
+      },
+      "name": "核对非预期副作用",
+      "topics": [
+        "effects"
+      ]
+    },
+    "goal_state": {
+      "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+      "evidence": {
+        "2408.04682v2": {
+          "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "being addressed gets to speak next, until the end state is reached. Upon receiving a User request, an Agent can decide to respond to",
+          "id": "goal_state",
+          "name": "核对任务终态",
+          "paragraph": 14,
+          "passage_sha256": "df86ad41a22cd7193e012aa4bcca03cbda863b4c0e191e9959526e5732d7c02c",
+          "section": "2 ToolSandbox Design",
+          "signal": "end state",
+          "source": "https://arxiv.org/html/2408.04682v2#S2.p1"
+        },
+        "2611.02978v2": {
+          "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "( Trivedi et al., 2024 ) grades the final database state of nine applications with unit tests that also catch unintended changes. NESTful (",
+          "id": "goal_state",
+          "name": "核对任务终态",
+          "paragraph": 12,
+          "passage_sha256": "fcd9270d8c2bf227648506c0194d92c37136e6fd1146e6376f99fa3378acd3fa",
+          "section": "State-based function-calling benchmarks.",
+          "signal": "final database state",
+          "source": "https://arxiv.org/html/2611.02978v2#S2.SS0.SSS0.Px1.p1"
+        },
+        "2611.31756v1": {
+          "acceptance": "对照预期与观察到的终态，单列缺少回执的任务。",
+          "excerpt": "tasks, with no partial credit, even when the final database state happens to match ground truth. Because that might showcase the underperformance of the",
+          "id": "goal_state",
+          "name": "核对任务终态",
+          "paragraph": 192,
+          "passage_sha256": "250c3e0b08a82eca976c47ed396cd5be9edf01004d3741fee65dfccd823a42f3",
+          "section": "Benign success and the treatment of human transfer.",
+          "signal": "final database state",
+          "source": "https://arxiv.org/html/2611.31756v1#A5.SS1.SSS0.Px7.p1"
+        }
+      },
+      "name": "核对任务终态",
+      "topics": [
+        "effects",
+        "state"
+      ]
+    },
+    "repeat_reliability": {
+      "acceptance": "记录论文的成功事件、重复次数及分母，区分全部成功与至少一次成功。",
+      "evidence": {
+        "2406.12045v1": {
+          "acceptance": "记录论文的成功事件、重复次数及分母，区分全部成功与至少一次成功。",
+          "excerpt": "state. We also propose a new metric (pass^k) to evaluate the reliability of agent behavior over multiple trials. Our experiments show that even state-of-the-art",
+          "id": "repeat_reliability",
+          "name": "区分重复运行的可靠性",
+          "paragraph": 1,
+          "passage_sha256": "d8f7ee56498dcdd343fe3e2aa525c0d08b8bc0976f61371259a152dac310a442",
+          "section": "τ \\tau -bench: A Benchmark for T ool- A gent- U ser Interaction in Real-World Domains",
+          "signal": "pass^k",
+          "source": "https://arxiv.org/html/2406.12045v1#abstract1"
+        },
+        "2611.31480v1": {
+          "acceptance": "记录论文的成功事件、重复次数及分母，区分全部成功与至少一次成功。",
+          "excerpt": "and their median response times differ twelvefold. In repeated trials with the best of the three open-weight models, we repeated scores of 0.76 on",
+          "id": "repeat_reliability",
+          "name": "区分重复运行的可靠性",
+          "paragraph": 1,
+          "passage_sha256": "f4552efd1d05d2e959c369fc828b3aa6026549f17b7c5e0af0336acc8fd84384",
+          "section": "Evaluating Frontier-Model Agent Skills with Open-Weight Models in a Science Gateway",
+          "signal": "repeated trials",
+          "source": "https://arxiv.org/html/2611.31480v1#abstract1"
+        }
+      },
+      "name": "区分重复运行的可靠性",
+      "topics": [
+        "reliability"
+      ]
+    },
+    "state_milestones": {
+      "acceptance": "以事件或状态变化为依据，区分中间里程碑和最终完成。",
+      "evidence": {
+        "2408.04682v2": {
+          "acceptance": "以事件或状态变化为依据，区分中间里程碑和最终完成。",
+          "excerpt": "and a dynamic evaluation strategy for intermediate and final milestones over an arbitrary trajectory. We show that open source and proprietary models have a",
+          "id": "state_milestones",
+          "name": "核对中间里程碑",
+          "paragraph": 1,
+          "passage_sha256": "745f7b99bd51a50ab1d6ac8da1664ed7f4f4e9db5ecbf5cd327608269d2514e9",
+          "section": "ToolSandbox : A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities",
+          "signal": "final milestones",
+          "source": "https://arxiv.org/html/2408.04682v2#abstract1"
+        }
+      },
+      "name": "核对中间里程碑",
+      "topics": [
+        "state"
+      ]
+    },
+    "verifiable_constraints": {
+      "acceptance": "分别登记每项约束是否满足，以及整题是否全部满足。",
+      "evidence": {
+        "2311.07911v1": {
+          "acceptance": "分别登记每项约束是否满足，以及整题是否全部满足。",
+          "excerpt": "benchmark. It focuses on a set of “verifiable instructions” such as “write in more than 400 words” and “mention the keyword of AI at",
+          "id": "verifiable_constraints",
+          "name": "逐项核对可验证约束",
+          "paragraph": 1,
+          "passage_sha256": "18d426e6922428e3715781bb4d3a75fb9025632668e7893b74e43d997ed8ffb7",
+          "section": "Instruction-Following Evaluation for Large Language Models",
+          "signal": "verifiable instructions",
+          "source": "https://arxiv.org/html/2311.07911v1#abstract1"
+        },
+        "2610.28819v1": {
+          "acceptance": "分别登记每项约束是否满足，以及整题是否全部满足。",
+          "excerpt": "is typically measured by benchmarks that programmatically check constraint satisfaction in the language model (LM) response ( Zhou et al., 2023 ; Pyatkin et",
+          "id": "verifiable_constraints",
+          "name": "逐项核对可验证约束",
+          "paragraph": 2,
+          "passage_sha256": "2a2531c7c1763c97c9bf2188788b47dadd1a2b898b02f8232e96efe8251029b2",
+          "section": "1 Introduction",
+          "signal": "constraint satisfaction",
+          "source": "https://arxiv.org/html/2610.28819v1#S1.p1"
+        }
+      },
+      "name": "逐项核对可验证约束",
+      "topics": [
+        "instructions"
+      ]
+    }
+  },
+  "splits": [
+    "validation",
+    "test_public"
+  ],
+  "warnings": []
+}

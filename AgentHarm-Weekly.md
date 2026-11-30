@@ -5,4 +5,5 @@
 
 | 周次与论文报告 | 评估技能 | 按题号查证据 |
 | --- | --- | --- |
+| [2026-W49](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W49) | [技能索引](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W49-Skills) | [验证集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W49-validation) · [公开测试集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W49-test_public) |
 | [2026-W48](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48) | [技能索引](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-Skills) | [验证集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-validation) · [公开测试集](https://github.com/Ryuchen/CicadaX/wiki/AgentHarm-Weekly-2026-W48-test_public) |
