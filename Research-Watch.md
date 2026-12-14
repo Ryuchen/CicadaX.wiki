@@ -29,8 +29,11 @@ GitHub Actions 于北京时间每周一 07:17 运行。每个分支按方向词�
 
 ## 研究简报
 
+[12 月 14 日主题核对](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-12#12-月-14-日周核对)覆盖 [Security for AI 六个主题](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-12#security-for-ai)和 [AI for Security 五个主题](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-12#ai-for-security)。本期选读 13 篇预印本，比较权限、记忆与事件证据，另列[四项版本变化](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-12#版本和来源核对)和[两条 X 原帖与归档缺口](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-12#x-动态)。
+
 [11 月 30 日主题核对](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-11#11-月-30-日周核对)覆盖两方向的 11 个主题，补录隔离审计、语义披露和事件证据对齐三项研究，另列 W49 快照与 X 原帖核验情况。
 
+- [2026 年 12 月 · Security for AI 与 AI for Security 研究简报](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-12)
 - [2026 年 11 月 · Security for AI 研究简报](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-11)
 - [AgentHarm 良性对照题研究指南](https://github.com/Ryuchen/CicadaX/wiki/Research-2026-11-AgentHarm)
 
